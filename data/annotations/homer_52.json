@@ -1,0 +1,48 @@
+{
+  "id": "homer_52",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.15,
+      "subtask": "pick up the left and right shoe lace"
+    },
+    {
+      "start_sec": 1.15,
+      "end_sec": 3.407,
+      "subtask": "pull the shoelaces to loosen the grey shoe"
+    },
+    {
+      "start_sec": 3.407,
+      "end_sec": 8.716,
+      "subtask": "pull and cross the shoelaces of the grey shoe"
+    },
+    {
+      "start_sec": 8.716,
+      "end_sec": 16.223,
+      "subtask": "Make a loop (\"bunny ear\") with both laces"
+    },
+    {
+      "start_sec": 16.223,
+      "end_sec": 23.796,
+      "subtask": "push a section of the wrapped lace through the hole that forms behind the loop, creating a second loop."
+    },
+    {
+      "start_sec": 23.796,
+      "end_sec": 31.905,
+      "subtask": "pull both loops outward until the knot is snug"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 92,
+    "local_reannotation_saved_at_unix": 1782490479.8023329,
+    "num_segments": 6,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/28_Tying%20shoelaces_20260307_123827_001.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_52.mp4",
+  "video_bytes": 80089216
+}

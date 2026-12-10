@@ -1,0 +1,104 @@
+{
+  "episode_id": "homer_60",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.0,
+      "labels": {
+        "subtask": "Place stack of yellow books onto shelf",
+        "verb": "place",
+        "object": "stack of yellow books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 6.0,
+      "end": 13.5,
+      "labels": {
+        "subtask": "Place stack of books onto shelf",
+        "verb": "place",
+        "object": "stack of books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 15.0,
+      "end": 21.0,
+      "labels": {
+        "subtask": "Place stack of books onto shelf",
+        "verb": "place",
+        "object": "stack of books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 23.0,
+      "end": 30.5,
+      "labels": {
+        "subtask": "Place stack of books onto shelf",
+        "verb": "place",
+        "object": "stack of books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 32.0,
+      "end": 40.0,
+      "labels": {
+        "subtask": "Place stack of books onto shelf",
+        "verb": "place",
+        "object": "stack of books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 41.5,
+      "end": 45.0,
+      "labels": {
+        "subtask": "Place book onto shelf",
+        "verb": "place",
+        "object": "book",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 46.5,
+      "end": 50.0,
+      "labels": {
+        "subtask": "Place book onto shelf",
+        "verb": "place",
+        "object": "book",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 51.5,
+      "end": 54.5,
+      "labels": {
+        "subtask": "Place book onto shelf",
+        "verb": "place",
+        "object": "book",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 56.0,
+      "end": 67.5,
+      "labels": {
+        "subtask": "Place stack of books onto shelf",
+        "verb": "place",
+        "object": "stack of books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    }
+  ]
+}

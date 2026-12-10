@@ -1,0 +1,599 @@
+{
+  "episode_id": "homer_12",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "labels": {
+        "subtask": "Pick up blue-lid formula container",
+        "verb": "pick up",
+        "object": "blue-lid formula container",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 3.0,
+      "end": 4.5,
+      "labels": {
+        "subtask": "Open lid of blue-lid formula container",
+        "verb": "open",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 4.5,
+      "end": 6.0,
+      "labels": {
+        "subtask": "Close lid of blue-lid formula container",
+        "verb": "close",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 6.5,
+      "end": 8.0,
+      "labels": {
+        "subtask": "Open lid of blue-lid formula container",
+        "verb": "open",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 8.5,
+      "end": 9.5,
+      "labels": {
+        "subtask": "Close lid of blue-lid formula container",
+        "verb": "close",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 9.5,
+      "end": 10.5,
+      "labels": {
+        "subtask": "Place blue-lid formula container on counter",
+        "verb": "place",
+        "object": "blue-lid formula container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 11.0,
+      "end": 12.0,
+      "labels": {
+        "subtask": "Pick up red-lid coffee jar",
+        "verb": "pick up",
+        "object": "red-lid coffee jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 12.0,
+      "end": 16.0,
+      "labels": {
+        "subtask": "Unscrew red lid of coffee jar",
+        "verb": "open",
+        "object": "red lid",
+        "target": "coffee jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 16.5,
+      "end": 19.5,
+      "labels": {
+        "subtask": "Screw red lid onto coffee jar",
+        "verb": "close",
+        "object": "red lid",
+        "target": "coffee jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 20.0,
+      "end": 21.0,
+      "labels": {
+        "subtask": "Place red-lid coffee jar on counter",
+        "verb": "place",
+        "object": "red-lid coffee jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 22.0,
+      "end": 22.5,
+      "labels": {
+        "subtask": "Pick up black-lid glass jar",
+        "verb": "pick up",
+        "object": "black-lid glass jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 22.5,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Unscrew black lid of glass jar",
+        "verb": "open",
+        "object": "black lid",
+        "target": "glass jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 26.0,
+      "end": 27.5,
+      "labels": {
+        "subtask": "Screw black lid onto glass jar",
+        "verb": "close",
+        "object": "black lid",
+        "target": "glass jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 28.0,
+      "end": 28.5,
+      "labels": {
+        "subtask": "Place black-lid glass jar on counter",
+        "verb": "place",
+        "object": "black-lid glass jar",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 29.0,
+      "end": 29.5,
+      "labels": {
+        "subtask": "Pick up orange-lid jar",
+        "verb": "pick up",
+        "object": "orange-lid jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 30.0,
+      "end": 34.0,
+      "labels": {
+        "subtask": "Unscrew orange lid of jar",
+        "verb": "open",
+        "object": "orange lid",
+        "target": "jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "labels": {
+        "subtask": "Screw orange lid onto jar",
+        "verb": "close",
+        "object": "orange lid",
+        "target": "jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 37.0,
+      "end": 38.0,
+      "labels": {
+        "subtask": "Place orange-lid jar on counter",
+        "verb": "place",
+        "object": "orange-lid jar",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 38.5,
+      "end": 39.0,
+      "labels": {
+        "subtask": "Pick up light-blue-lid rectangular container",
+        "verb": "pick up",
+        "object": "light-blue-lid rectangular container",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 39.5,
+      "end": 42.0,
+      "labels": {
+        "subtask": "Open light-blue lid of rectangular container",
+        "verb": "open",
+        "object": "light-blue lid",
+        "target": "rectangular container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 42.5,
+      "end": 49.0,
+      "labels": {
+        "subtask": "Close light-blue lid of rectangular container",
+        "verb": "close",
+        "object": "light-blue lid",
+        "target": "rectangular container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 49.5,
+      "end": 50.5,
+      "labels": {
+        "subtask": "Place light-blue-lid rectangular container on counter",
+        "verb": "place",
+        "object": "light-blue-lid rectangular container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 51.0,
+      "end": 51.5,
+      "labels": {
+        "subtask": "Pick up silver metal canister",
+        "verb": "pick up",
+        "object": "silver metal canister",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 51.5,
+      "end": 53.5,
+      "labels": {
+        "subtask": "Open lid of silver metal canister",
+        "verb": "open",
+        "object": "lid",
+        "target": "silver metal canister",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 54.0,
+      "end": 59.5,
+      "labels": {
+        "subtask": "Close lid of silver metal canister",
+        "verb": "close",
+        "object": "lid",
+        "target": "silver metal canister",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 60.0,
+      "end": 61.0,
+      "labels": {
+        "subtask": "Place silver metal canister on counter",
+        "verb": "place",
+        "object": "silver metal canister",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 61.5,
+      "end": 62.5,
+      "labels": {
+        "subtask": "Pick up pink-cap clear bottle",
+        "verb": "pick up",
+        "object": "pink-cap clear bottle",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 62.5,
+      "end": 67.5,
+      "labels": {
+        "subtask": "Unscrew pink cap of clear bottle",
+        "verb": "open",
+        "object": "pink cap",
+        "target": "clear bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 68.0,
+      "end": 70.5,
+      "labels": {
+        "subtask": "Screw pink cap onto clear bottle",
+        "verb": "close",
+        "object": "pink cap",
+        "target": "clear bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 71.0,
+      "end": 71.5,
+      "labels": {
+        "subtask": "Place pink-cap clear bottle on counter",
+        "verb": "place",
+        "object": "pink-cap clear bottle",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 72.5,
+      "end": 73.5,
+      "labels": {
+        "subtask": "Pick up green-cap green bottle",
+        "verb": "pick up",
+        "object": "green-cap green bottle",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 73.5,
+      "end": 78.5,
+      "labels": {
+        "subtask": "Unscrew green cap of green bottle",
+        "verb": "open",
+        "object": "green cap",
+        "target": "green bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 79.0,
+      "end": 82.0,
+      "labels": {
+        "subtask": "Screw green cap onto green bottle",
+        "verb": "close",
+        "object": "green cap",
+        "target": "green bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 82.0,
+      "end": 83.0,
+      "labels": {
+        "subtask": "Place green-cap green bottle on counter",
+        "verb": "place",
+        "object": "green-cap green bottle",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 83.5,
+      "end": 85.0,
+      "labels": {
+        "subtask": "Pick up blue-lid formula container from counter",
+        "verb": "pick up",
+        "object": "blue-lid formula container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 85.0,
+      "end": 87.0,
+      "labels": {
+        "subtask": "Open lid of blue-lid formula container",
+        "verb": "open",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 87.5,
+      "end": 88.5,
+      "labels": {
+        "subtask": "Close lid of blue-lid formula container",
+        "verb": "close",
+        "object": "lid",
+        "target": "blue-lid formula container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 89.0,
+      "end": 90.0,
+      "labels": {
+        "subtask": "Place blue-lid formula container on counter",
+        "verb": "place",
+        "object": "blue-lid formula container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 91.0,
+      "end": 92.0,
+      "labels": {
+        "subtask": "Pick up light-blue-lid rectangular container from counter",
+        "verb": "pick up",
+        "object": "light-blue-lid rectangular container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 92.5,
+      "end": 94.0,
+      "labels": {
+        "subtask": "Open light-blue lid of rectangular container",
+        "verb": "open",
+        "object": "light-blue lid",
+        "target": "rectangular container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 94.5,
+      "end": 96.0,
+      "labels": {
+        "subtask": "Close light-blue lid of rectangular container",
+        "verb": "close",
+        "object": "light-blue lid",
+        "target": "rectangular container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 96.5,
+      "end": 97.5,
+      "labels": {
+        "subtask": "Place light-blue-lid rectangular container on counter",
+        "verb": "place",
+        "object": "light-blue-lid rectangular container",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 98.5,
+      "end": 99.5,
+      "labels": {
+        "subtask": "Pick up pink-cap clear bottle from counter",
+        "verb": "pick up",
+        "object": "pink-cap clear bottle",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 99.5,
+      "end": 105.0,
+      "labels": {
+        "subtask": "Unscrew pink cap of clear bottle",
+        "verb": "open",
+        "object": "pink cap",
+        "target": "clear bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 105.5,
+      "end": 108.0,
+      "labels": {
+        "subtask": "Screw pink cap onto clear bottle",
+        "verb": "close",
+        "object": "pink cap",
+        "target": "clear bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 108.5,
+      "end": 109.5,
+      "labels": {
+        "subtask": "Place pink-cap clear bottle on counter",
+        "verb": "place",
+        "object": "pink-cap clear bottle",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 109.5,
+      "end": 110.5,
+      "labels": {
+        "subtask": "Pick up red-lid coffee jar from counter",
+        "verb": "pick up",
+        "object": "red-lid coffee jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 111.0,
+      "end": 114.0,
+      "labels": {
+        "subtask": "Unscrew red lid of coffee jar",
+        "verb": "open",
+        "object": "red lid",
+        "target": "coffee jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 114.5,
+      "end": 117.0,
+      "labels": {
+        "subtask": "Screw red lid onto coffee jar",
+        "verb": "close",
+        "object": "red lid",
+        "target": "coffee jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 117.5,
+      "end": 119.0,
+      "labels": {
+        "subtask": "Place red-lid coffee jar on counter",
+        "verb": "place",
+        "object": "red-lid coffee jar",
+        "target": "counter",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 119.0,
+      "end": 120.0,
+      "labels": {
+        "subtask": "Pick up silver metal canister from counter",
+        "verb": "pick up",
+        "object": "silver metal canister",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 120.5,
+      "end": 121.5,
+      "labels": {
+        "subtask": "Open lid of silver metal canister",
+        "verb": "open",
+        "object": "lid",
+        "target": "silver metal canister",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 122.0,
+      "end": 123.0,
+      "labels": {
+        "subtask": "Close lid of silver metal canister",
+        "verb": "close",
+        "object": "lid",
+        "target": "silver metal canister",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 123.5,
+      "end": 124.0,
+      "labels": {
+        "subtask": "Place silver metal canister on counter",
+        "verb": "place",
+        "object": "silver metal canister",
+        "target": "counter",
+        "hand": "left"
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "source": "macrodata/WGO-Bench",
+  "subset": "egocentric (homer_*)",
+  "num_episodes": 25,
+  "total_segments": 470,
+  "total_video_bytes": 546206610,
+  "total_video_size_human": "520.90 MB",
+  "episodes": [
+    {
+      "id": "homer_1",
+      "instruction": "use pitcher to pour water into tall glass and wine glass",
+      "num_segments": 20,
+      "video_bytes": 25139913,
+      "video_size_mb": 23.98,
+      "video_file": "videos/homer_1.mp4",
+      "annotation_file": "annotations/homer_1.json"
+    },
+    {
+      "id": "homer_10",
+      "instruction": "clean the countertop and stovetop with a cloth",
+      "num_segments": 10,
+      "video_bytes": 18503832,
+      "video_size_mb": 17.65,
+      "video_file": "videos/homer_10.mp4",
+      "annotation_file": "annotations/homer_10.json"
+    },
+    {
+      "id": "homer_11",
+      "instruction": "open, inspect and close all containers, bottles and jars in front of you",
+      "num_segments": 41,
+      "video_bytes": 24038677,
+      "video_size_mb": 22.93,
+      "video_file": "videos/homer_11.mp4",
+      "annotation_file": "annotations/homer_11.json"
+    },
+    {
+      "id": "homer_12",
+      "instruction": "open, inspect and close all containers, bottles and jars in front of you",
+      "num_segments": 58,
+      "video_bytes": 19494862,
+      "video_size_mb": 18.59,
+      "video_file": "videos/homer_12.mp4",
+      "annotation_file": "annotations/homer_12.json"
+    },
+    {
+      "id": "homer_15",
+      "instruction": "fold the laundry items neatly",
+      "num_segments": 26,
+      "video_bytes": 28755543,
+      "video_size_mb": 27.42,
+      "video_file": "videos/homer_15.mp4",
+      "annotation_file": "annotations/homer_15.json"
+    },
+    {
+      "id": "homer_2",
+      "instruction": "wash the dishes in the sink",
+      "num_segments": 30,
+      "video_bytes": 44783416,
+      "video_size_mb": 42.71,
+      "video_file": "videos/homer_2.mp4",
+      "annotation_file": "annotations/homer_2.json"
+    },
+    {
+      "id": "homer_29",
+      "instruction": "dice an onion",
+      "num_segments": 13,
+      "video_bytes": 13008023,
+      "video_size_mb": 12.41,
+      "video_file": "videos/homer_29.mp4",
+      "annotation_file": "annotations/homer_29.json"
+    },
+    {
+      "id": "homer_3",
+      "instruction": "use a spoon to stir contents in a bowl",
+      "num_segments": 9,
+      "video_bytes": 25892105,
+      "video_size_mb": 24.69,
+      "video_file": "videos/homer_3.mp4",
+      "annotation_file": "annotations/homer_3.json"
+    },
+    {
+      "id": "homer_33",
+      "instruction": "dice an onion with a nice",
+      "num_segments": 8,
+      "video_bytes": 12598777,
+      "video_size_mb": 12.02,
+      "video_file": "videos/homer_33.mp4",
+      "annotation_file": "annotations/homer_33.json"
+    },
+    {
+      "id": "homer_37",
+      "instruction": "chop the left tomato into dices on the cutting board",
+      "num_segments": 6,
+      "video_bytes": 13415901,
+      "video_size_mb": 12.79,
+      "video_file": "videos/homer_37.mp4",
+      "annotation_file": "annotations/homer_37.json"
+    },
+    {
+      "id": "homer_38",
+      "instruction": "set a table",
+      "num_segments": 19,
+      "video_bytes": 29765675,
+      "video_size_mb": 28.39,
+      "video_file": "videos/homer_38.mp4",
+      "annotation_file": "annotations/homer_38.json"
+    },
+    {
+      "id": "homer_39",
+      "instruction": "Spray and wipe countertop, clean stovetop, wipe dining table",
+      "num_segments": 36,
+      "video_bytes": 48106179,
+      "video_size_mb": 45.88,
+      "video_file": "videos/homer_39.mp4",
+      "annotation_file": "annotations/homer_39.json"
+    },
+    {
+      "id": "homer_4",
+      "instruction": "Clean tables, desks, or shelves with a cloth",
+      "num_segments": 15,
+      "video_bytes": 31241559,
+      "video_size_mb": 29.79,
+      "video_file": "videos/homer_4.mp4",
+      "annotation_file": "annotations/homer_4.json"
+    },
+    {
+      "id": "homer_40",
+      "instruction": "Spray and wipe countertop, clean stovetop, wipe dining table",
+      "num_segments": 13,
+      "video_bytes": 20120590,
+      "video_size_mb": 19.19,
+      "video_file": "videos/homer_40.mp4",
+      "annotation_file": "annotations/homer_40.json"
+    },
+    {
+      "id": "homer_41",
+      "instruction": "",
+      "num_segments": 7,
+      "video_bytes": 18118432,
+      "video_size_mb": 17.28,
+      "video_file": "videos/homer_41.mp4",
+      "annotation_file": "annotations/homer_41.json"
+    },
+    {
+      "id": "homer_48",
+      "instruction": "",
+      "num_segments": 27,
+      "video_bytes": 17518185,
+      "video_size_mb": 16.71,
+      "video_file": "videos/homer_48.mp4",
+      "annotation_file": "annotations/homer_48.json"
+    },
+    {
+      "id": "homer_5",
+      "instruction": "use a cloth to dust white shelf",
+      "num_segments": 10,
+      "video_bytes": 18816444,
+      "video_size_mb": 17.94,
+      "video_file": "videos/homer_5.mp4",
+      "annotation_file": "annotations/homer_5.json"
+    },
+    {
+      "id": "homer_50",
+      "instruction": "",
+      "num_segments": 27,
+      "video_bytes": 7301658,
+      "video_size_mb": 6.96,
+      "video_file": "videos/homer_50.mp4",
+      "annotation_file": "annotations/homer_50.json"
+    },
+    {
+      "id": "homer_52",
+      "instruction": "",
+      "num_segments": 6,
+      "video_bytes": 7600566,
+      "video_size_mb": 7.25,
+      "video_file": "videos/homer_52.mp4",
+      "annotation_file": "annotations/homer_52.json"
+    },
+    {
+      "id": "homer_53",
+      "instruction": "",
+      "num_segments": 12,
+      "video_bytes": 24873318,
+      "video_size_mb": 23.72,
+      "video_file": "videos/homer_53.mp4",
+      "annotation_file": "annotations/homer_53.json"
+    },
+    {
+      "id": "homer_56",
+      "instruction": "",
+      "num_segments": 9,
+      "video_bytes": 9951428,
+      "video_size_mb": 9.49,
+      "video_file": "videos/homer_56.mp4",
+      "annotation_file": "annotations/homer_56.json"
+    },
+    {
+      "id": "homer_59",
+      "instruction": "Record yourself picking a single item from a home shelf, bookcase, or closet. Show the full reach-and-grab motion with your hands visible.",
+      "num_segments": 20,
+      "video_bytes": 22198626,
+      "video_size_mb": 21.17,
+      "video_file": "videos/homer_59.mp4",
+      "annotation_file": "annotations/homer_59.json"
+    },
+    {
+      "id": "homer_60",
+      "instruction": "Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.",
+      "num_segments": 18,
+      "video_bytes": 17857469,
+      "video_size_mb": 17.03,
+      "video_file": "videos/homer_60.mp4",
+      "annotation_file": "annotations/homer_60.json"
+    },
+    {
+      "id": "homer_7",
+      "instruction": "draw simple beach and ocean scene using a pencil",
+      "num_segments": 10,
+      "video_bytes": 20915063,
+      "video_size_mb": 19.95,
+      "video_file": "videos/homer_7.mp4",
+      "annotation_file": "annotations/homer_7.json"
+    },
+    {
+      "id": "homer_9",
+      "instruction": "wash the two glasses in the sink",
+      "num_segments": 20,
+      "video_bytes": 26190369,
+      "video_size_mb": 24.98,
+      "video_file": "videos/homer_9.mp4",
+      "annotation_file": "annotations/homer_9.json"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "homer_29",
+  "instruction": "dice an onion",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 2.709,
+      "subtask": "pick up the onion and the knife"
+    },
+    {
+      "start_sec": 2.709,
+      "end_sec": 7.435,
+      "subtask": "cut the top of the red onion with a knife"
+    },
+    {
+      "start_sec": 7.435,
+      "end_sec": 14.109,
+      "subtask": "cut the bottom of the red onion with a knife"
+    },
+    {
+      "start_sec": 14.109,
+      "end_sec": 30.037,
+      "subtask": "peel the outer skin of the red onion using hand"
+    },
+    {
+      "start_sec": 30.037,
+      "end_sec": 30.852,
+      "subtask": "place the red onion on the cutting board"
+    },
+    {
+      "start_sec": 30.852,
+      "end_sec": 31.632,
+      "subtask": "place the knife on the cutting board"
+    },
+    {
+      "start_sec": 31.632,
+      "end_sec": 32.233,
+      "subtask": "pick up the onion peel"
+    },
+    {
+      "start_sec": 32.233,
+      "end_sec": 36.677,
+      "subtask": "throw the onion peel into the trash bin"
+    },
+    {
+      "start_sec": 36.677,
+      "end_sec": 41.349,
+      "subtask": "pick up the onion and the knife"
+    },
+    {
+      "start_sec": 41.349,
+      "end_sec": 74.298,
+      "subtask": "dice the red onion on the cutting board"
+    },
+    {
+      "start_sec": 74.298,
+      "end_sec": 75.68,
+      "subtask": "pick up the cutting board"
+    },
+    {
+      "start_sec": 75.68,
+      "end_sec": 82.499,
+      "subtask": "scrape the diced onions from the cutting board into the bowl"
+    },
+    {
+      "start_sec": 82.499,
+      "end_sec": 84.889,
+      "subtask": "place the white cutting board with the knife on the counter next to the sink"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 79,
+    "local_reannotation_saved_at_unix": 1782487865.816689,
+    "num_segments": 13,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_002_Chopping%20vegetables%20or%20fruit_Dicing%20Onions.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_29.mp4",
+  "video_bytes": 13008023
+}

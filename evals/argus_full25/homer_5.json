@@ -1,0 +1,126 @@
+{
+  "episode_id": "homer_5",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "labels": {
+        "subtask": "Wipe top white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 5.0,
+      "end": 12.5,
+      "labels": {
+        "subtask": "Wipe lower white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "lower white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 14.5,
+      "end": 20.0,
+      "labels": {
+        "subtask": "Wipe book on top shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "book on top shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 20.5,
+      "end": 28.5,
+      "labels": {
+        "subtask": "Wipe top white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 29.0,
+      "end": 39.0,
+      "labels": {
+        "subtask": "Wipe lower white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "lower white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 39.5,
+      "end": 44.5,
+      "labels": {
+        "subtask": "Fold cloth on lower white shelf",
+        "verb": "fold",
+        "object": "cloth",
+        "target": "lower white shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 45.0,
+      "end": 68.0,
+      "labels": {
+        "subtask": "Wipe top white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 69.0,
+      "end": 73.5,
+      "labels": {
+        "subtask": "Wipe lower white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "lower white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 74.5,
+      "end": 90.5,
+      "labels": {
+        "subtask": "Wipe top white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 92.5,
+      "end": 107.0,
+      "labels": {
+        "subtask": "Wipe lower white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "lower white shelf",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 108.5,
+      "end": 129.0,
+      "labels": {
+        "subtask": "Wipe top white shelf with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top white shelf",
+        "hand": "right"
+      }
+    }
+  ]
+}

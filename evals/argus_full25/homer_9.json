@@ -1,0 +1,203 @@
+{
+  "episode_id": "homer_9",
+  "segments": [
+    {
+      "start": 3.0,
+      "end": 4.5,
+      "labels": {
+        "subtask": "Pick up first glass and green sponge from the sink",
+        "verb": "pick up",
+        "object": "first glass and sponge",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 5.0,
+      "end": 5.5,
+      "labels": {
+        "subtask": "Turn on the sink faucet",
+        "verb": "turn on",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 5.5,
+      "end": 9.0,
+      "labels": {
+        "subtask": "Wet first glass and sponge under running faucet",
+        "verb": "wet",
+        "object": "first glass and sponge",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 9.5,
+      "end": 10.0,
+      "labels": {
+        "subtask": "Turn off the sink faucet",
+        "verb": "turn off",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 10.5,
+      "end": 63.5,
+      "labels": {
+        "subtask": "Scrub first glass with green sponge over the sink",
+        "verb": "scrub",
+        "object": "first glass",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 64.0,
+      "end": 65.5,
+      "labels": {
+        "subtask": "Place first glass down in the sink",
+        "verb": "place",
+        "object": "first glass",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 66.0,
+      "end": 67.0,
+      "labels": {
+        "subtask": "Pick up second glass from the sink",
+        "verb": "pick up",
+        "object": "second glass",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 67.5,
+      "end": 103.5,
+      "labels": {
+        "subtask": "Scrub second glass with green sponge over the sink",
+        "verb": "scrub",
+        "object": "second glass",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 104.0,
+      "end": 105.0,
+      "labels": {
+        "subtask": "Place second glass and green sponge in the sink",
+        "verb": "place",
+        "object": "second glass and sponge",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 105.5,
+      "end": 106.0,
+      "labels": {
+        "subtask": "Turn on the sink faucet",
+        "verb": "turn on",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 106.5,
+      "end": 107.5,
+      "labels": {
+        "subtask": "Rinse hands under running faucet",
+        "verb": "rinse",
+        "object": "hands",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 108.0,
+      "end": 108.5,
+      "labels": {
+        "subtask": "Pick up first glass from the sink",
+        "verb": "pick up",
+        "object": "first glass",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 108.5,
+      "end": 130.5,
+      "labels": {
+        "subtask": "Rinse first glass under running faucet",
+        "verb": "rinse",
+        "object": "first glass",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 131.0,
+      "end": 133.0,
+      "labels": {
+        "subtask": "Place rinsed first glass on the counter beside the sink",
+        "verb": "place",
+        "object": "first glass",
+        "target": "counter",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 133.0,
+      "end": 134.5,
+      "labels": {
+        "subtask": "Pick up second glass from the sink",
+        "verb": "pick up",
+        "object": "second glass",
+        "target": "sink",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 134.5,
+      "end": 159.5,
+      "labels": {
+        "subtask": "Rinse second glass under running faucet",
+        "verb": "rinse",
+        "object": "second glass",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 160.0,
+      "end": 162.5,
+      "labels": {
+        "subtask": "Turn off the sink faucet",
+        "verb": "turn off",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 163.0,
+      "end": 166.5,
+      "labels": {
+        "subtask": "Place rinsed second glass on the counter beside the sink",
+        "verb": "place",
+        "object": "second glass",
+        "target": "counter",
+        "hand": "both"
+      }
+    }
+  ]
+}

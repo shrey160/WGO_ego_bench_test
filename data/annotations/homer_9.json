@@ -1,0 +1,118 @@
+{
+  "id": "homer_9",
+  "instruction": "wash the two glasses in the sink",
+  "segments": [
+    {
+      "start_sec": 2.817,
+      "end_sec": 5.473,
+      "subtask": "turn on the kitchen faucet"
+    },
+    {
+      "start_sec": 5.473,
+      "end_sec": 7.036,
+      "subtask": "pick up right clear glass with the green dishcloth inside"
+    },
+    {
+      "start_sec": 7.036,
+      "end_sec": 9.157,
+      "subtask": "rinse the green dishcloth and the right clear glass under the running water in the sink"
+    },
+    {
+      "start_sec": 9.157,
+      "end_sec": 10.275,
+      "subtask": "turn off kitchen faucet"
+    },
+    {
+      "start_sec": 10.275,
+      "end_sec": 39.269,
+      "subtask": "wash the inside of clear glass using a green dishcloth under"
+    },
+    {
+      "start_sec": 39.269,
+      "end_sec": 65.655,
+      "subtask": "wash the outside of clear glass using a green dishcloth"
+    },
+    {
+      "start_sec": 65.655,
+      "end_sec": 66.563,
+      "subtask": "place the clear glass into the sink to the right-center"
+    },
+    {
+      "start_sec": 66.563,
+      "end_sec": 67.879,
+      "subtask": "pick up the clear glass from the left-center of the sink"
+    },
+    {
+      "start_sec": 67.879,
+      "end_sec": 73.525,
+      "subtask": "wash the inside of clear glass in your hand using a green dishcloth"
+    },
+    {
+      "start_sec": 73.525,
+      "end_sec": 104.092,
+      "subtask": "wash the outside of clear glass using a green dishcloth under"
+    },
+    {
+      "start_sec": 104.092,
+      "end_sec": 105.478,
+      "subtask": "place the clear glass to the center of sink"
+    },
+    {
+      "start_sec": 105.478,
+      "end_sec": 106.927,
+      "subtask": "turn on the kitchen faucet"
+    },
+    {
+      "start_sec": 106.927,
+      "end_sec": 107.964,
+      "subtask": "clean your hands under the running faucet"
+    },
+    {
+      "start_sec": 107.964,
+      "end_sec": 109.187,
+      "subtask": "pickup the right clear glass from the sink"
+    },
+    {
+      "start_sec": 109.187,
+      "end_sec": 130.593,
+      "subtask": "rinse the glass in your hand under the running tap"
+    },
+    {
+      "start_sec": 130.593,
+      "end_sec": 133.019,
+      "subtask": "place the clear glass in your hand to the left edge of the sink"
+    },
+    {
+      "start_sec": 133.019,
+      "end_sec": 135.724,
+      "subtask": "pickup the clear glass from the sink"
+    },
+    {
+      "start_sec": 135.724,
+      "end_sec": 159.419,
+      "subtask": "rinse the glass in your hand under the running water"
+    },
+    {
+      "start_sec": 159.419,
+      "end_sec": 162.578,
+      "subtask": "turn off kitchen faucet"
+    },
+    {
+      "start_sec": 162.578,
+      "end_sec": 167.515,
+      "subtask": "place the clear glass in your hand to the left edge of the sink and above the clear glass"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 70,
+    "local_reannotation_saved_at_unix": 1782484600.948663,
+    "num_segments": 20,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/22_Washing%20dishes%20by%20hand_washing%20plate.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_9.mp4",
+  "video_bytes": 26190369
+}

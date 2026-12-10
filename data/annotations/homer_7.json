@@ -1,0 +1,68 @@
+{
+  "id": "homer_7",
+  "instruction": "draw simple beach and ocean scene using a pencil",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.333,
+      "subtask": "pick up the pencil"
+    },
+    {
+      "start_sec": 1.333,
+      "end_sec": 21.551,
+      "subtask": "draw a sun on the white paper with a pen in the center of the paper"
+    },
+    {
+      "start_sec": 21.551,
+      "end_sec": 39.16,
+      "subtask": "draw clouds on the paper right next to the sun"
+    },
+    {
+      "start_sec": 39.16,
+      "end_sec": 45.051,
+      "subtask": "draw birds next to the clouds on the paper"
+    },
+    {
+      "start_sec": 45.051,
+      "end_sec": 53.664,
+      "subtask": "draw curved lines beach at the bottom right of the paper"
+    },
+    {
+      "start_sec": 53.664,
+      "end_sec": 87.329,
+      "subtask": "draw a palm tree in the middle of hills with a pen"
+    },
+    {
+      "start_sec": 87.329,
+      "end_sec": 101.391,
+      "subtask": "draw stones on the beach"
+    },
+    {
+      "start_sec": 101.391,
+      "end_sec": 117.447,
+      "subtask": "draw wavy lines representing to the left of beach using a pen"
+    },
+    {
+      "start_sec": 117.447,
+      "end_sec": 131.468,
+      "subtask": "draw clouds on the upper-left part of the paper with a pen"
+    },
+    {
+      "start_sec": 131.468,
+      "end_sec": 136.585,
+      "subtask": "draw birds in the sky around the cloud at top-left of the paper with a pen"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 68,
+    "local_reannotation_saved_at_unix": 1782483887.59743,
+    "num_segments": 10,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/201_Drawing%20or%20sketching_WhatsApp%20Video%202026-03-05%20at%2009.33.34.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_7.mp4",
+  "video_bytes": 20915063
+}

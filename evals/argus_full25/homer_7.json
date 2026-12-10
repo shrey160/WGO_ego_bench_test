@@ -1,0 +1,126 @@
+{
+  "episode_id": "homer_7",
+  "segments": [
+    {
+      "start": 4.0,
+      "end": 21.5,
+      "labels": {
+        "subtask": "Draw sun in upper center of paper",
+        "verb": "draw",
+        "object": "sun",
+        "target": "upper center of paper",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 24.5,
+      "end": 39.0,
+      "labels": {
+        "subtask": "Draw clouds on right side of sky",
+        "verb": "draw",
+        "object": "clouds",
+        "target": "right side of sky",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 40.0,
+      "end": 44.5,
+      "labels": {
+        "subtask": "Draw birds on right side of sky",
+        "verb": "draw",
+        "object": "birds",
+        "target": "right side of sky",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 46.5,
+      "end": 51.5,
+      "labels": {
+        "subtask": "Draw beach shoreline on bottom right of paper",
+        "verb": "draw",
+        "object": "beach shoreline",
+        "target": "bottom right of paper",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 53.0,
+      "end": 86.5,
+      "labels": {
+        "subtask": "Draw palm tree on beach",
+        "verb": "draw",
+        "object": "palm tree",
+        "target": "beach",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 90.5,
+      "end": 102.0,
+      "labels": {
+        "subtask": "Draw pebbles on beach",
+        "verb": "draw",
+        "object": "pebbles",
+        "target": "beach",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 104.5,
+      "end": 117.0,
+      "labels": {
+        "subtask": "Draw ocean waves on bottom left of paper",
+        "verb": "draw",
+        "object": "ocean waves",
+        "target": "bottom left of paper",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 121.0,
+      "end": 131.0,
+      "labels": {
+        "subtask": "Draw clouds on left side of sky",
+        "verb": "draw",
+        "object": "clouds",
+        "target": "left side of sky",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 132.0,
+      "end": 136.0,
+      "labels": {
+        "subtask": "Draw birds on left side of sky",
+        "verb": "draw",
+        "object": "birds",
+        "target": "left side of sky",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 136.5,
+      "end": 139.0,
+      "labels": {
+        "subtask": "Adjust paper on table",
+        "verb": "adjust",
+        "object": "paper",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 141.5,
+      "end": 142.5,
+      "labels": {
+        "subtask": "Place pencil on table",
+        "verb": "place",
+        "object": "pencil",
+        "target": "table",
+        "hand": "right"
+      }
+    }
+  ]
+}

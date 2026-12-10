@@ -1,0 +1,63 @@
+{
+  "id": "homer_56",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 0.599,
+      "end_sec": 3.704,
+      "subtask": "pick up the pink towel"
+    },
+    {
+      "start_sec": 3.704,
+      "end_sec": 6.684,
+      "subtask": "unfold the pink towel and hold it up horizontally with both hands"
+    },
+    {
+      "start_sec": 6.684,
+      "end_sec": 12.66,
+      "subtask": "fold the pink towel in half"
+    },
+    {
+      "start_sec": 12.66,
+      "end_sec": 16.636,
+      "subtask": "fold the pink towel in half on the table"
+    },
+    {
+      "start_sec": 16.636,
+      "end_sec": 20.731,
+      "subtask": "bring the bottom corners of the pink towel upward and gather them together in the center"
+    },
+    {
+      "start_sec": 20.731,
+      "end_sec": 26.862,
+      "subtask": "unfold the pink towel and fold it in half lengthwise on the table"
+    },
+    {
+      "start_sec": 26.862,
+      "end_sec": 43.768,
+      "subtask": "roll the pink towel on the white table"
+    },
+    {
+      "start_sec": 43.768,
+      "end_sec": 50.123,
+      "subtask": "smooth out the towel roll"
+    },
+    {
+      "start_sec": 50.123,
+      "end_sec": 53.345,
+      "subtask": "rotate the pink towel on the table 90 degrees clockwise"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 88,
+    "local_reannotation_saved_at_unix": 1782490302.1059608,
+    "num_segments": 9,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/44_Handling%20cloth%20%28folding%2C%20smoothing%2C%20pinching%29_V4.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_56.mp4",
+  "video_bytes": 9951428
+}

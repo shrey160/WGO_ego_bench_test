@@ -1,0 +1,56 @@
+[
+  {
+    "type": "file",
+    "oid": "bed0738c7eeb449bca98b5d2f33c89a1ee56349a",
+    "size": 2504,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "b2633195262c01a0e4573c2fcb16c5e003c2026b",
+    "size": 8084,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "dedf029b862f36693f85add133a86f6f380830f9",
+    "size": 1401440590,
+    "lfs": {
+      "oid": "24c6c23447753385b9cea0d17f17d7a8aa74131d800d9bc9ab74d7669d7404ab",
+      "size": 1401440590,
+      "pointerSize": 135
+    },
+    "xetHash": "09e09f1aa98463b4b1cf81fe8e6e13b9871f4f0aed3928dbec1cffc6e252ae11",
+    "path": "data/annotations.parquet"
+  },
+  {
+    "type": "file",
+    "oid": "1ff88030c7f5293e441081f70fb55913d5eb2131",
+    "size": 862,
+    "path": "data/annotations.parquet.provenance.json"
+  },
+  {
+    "type": "file",
+    "oid": "cbbcea9c1521346702c31afb46bd9058536fce31",
+    "size": 5012,
+    "path": "scripts/embed_perception_states.py"
+  },
+  {
+    "type": "file",
+    "oid": "8a1285b5ccece54e5fdef60db565ac12ce490b73",
+    "size": 3247,
+    "path": "scripts/perception_sources.lock.json"
+  },
+  {
+    "type": "file",
+    "oid": "32b05d66b18ce5472386fb13de72dae028e0a58f",
+    "size": 10551,
+    "path": "scripts/perception_states.py"
+  },
+  {
+    "type": "file",
+    "oid": "7cae06a7013a620af072611c8dc768111678b690",
+    "size": 872,
+    "path": "summary.json"
+  }
+]

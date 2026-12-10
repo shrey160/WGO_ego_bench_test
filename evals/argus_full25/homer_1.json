@@ -1,0 +1,247 @@
+{
+  "episode_id": "homer_1",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 8.0,
+      "labels": {
+        "subtask": "Open pitcher lid",
+        "verb": "open",
+        "object": "pitcher lid",
+        "target": "pitcher",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 9.5,
+      "end": 11.5,
+      "labels": {
+        "subtask": "Pick up pitcher from table",
+        "verb": "pick up",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 11.5,
+      "end": 13.0,
+      "labels": {
+        "subtask": "Move tall glass to left on table",
+        "verb": "move",
+        "object": "tall glass",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 13.5,
+      "end": 20.5,
+      "labels": {
+        "subtask": "Pour water from pitcher into wine glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "wine glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 20.5,
+      "end": 21.5,
+      "labels": {
+        "subtask": "Place pitcher on table",
+        "verb": "place",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 22.0,
+      "end": 26.5,
+      "labels": {
+        "subtask": "Adjust pitcher lid to open spout",
+        "verb": "open",
+        "object": "pitcher lid",
+        "target": "pitcher",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 27.0,
+      "end": 28.5,
+      "labels": {
+        "subtask": "Pick up pitcher from table",
+        "verb": "pick up",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 28.5,
+      "end": 61.0,
+      "labels": {
+        "subtask": "Pour water from pitcher into wine glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "wine glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 63.0,
+      "end": 66.0,
+      "labels": {
+        "subtask": "Move tall glass closer on table",
+        "verb": "move",
+        "object": "tall glass",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 66.0,
+      "end": 67.5,
+      "labels": {
+        "subtask": "Place pitcher on table",
+        "verb": "place",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 68.0,
+      "end": 73.0,
+      "labels": {
+        "subtask": "Adjust pitcher lid",
+        "verb": "adjust",
+        "object": "pitcher lid",
+        "target": "pitcher",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 73.5,
+      "end": 75.0,
+      "labels": {
+        "subtask": "Pick up pitcher from table",
+        "verb": "pick up",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 75.0,
+      "end": 79.5,
+      "labels": {
+        "subtask": "Pour water from pitcher into tall glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "tall glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 79.5,
+      "end": 83.0,
+      "labels": {
+        "subtask": "Move wine glass to left on table",
+        "verb": "move",
+        "object": "wine glass",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 83.5,
+      "end": 133.5,
+      "labels": {
+        "subtask": "Pour water from pitcher into tall glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "tall glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 134.0,
+      "end": 137.0,
+      "labels": {
+        "subtask": "Pour water from pitcher into wine glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "wine glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 137.5,
+      "end": 140.0,
+      "labels": {
+        "subtask": "Pour water from pitcher into tall glass",
+        "verb": "pour",
+        "object": "water",
+        "target": "tall glass",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 140.0,
+      "end": 141.5,
+      "labels": {
+        "subtask": "Place pitcher on table",
+        "verb": "place",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 142.0,
+      "end": 147.5,
+      "labels": {
+        "subtask": "Move wine glass to upper left of table",
+        "verb": "move",
+        "object": "wine glass",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 148.0,
+      "end": 152.0,
+      "labels": {
+        "subtask": "Move tall glass back on table",
+        "verb": "move",
+        "object": "tall glass",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 152.5,
+      "end": 157.0,
+      "labels": {
+        "subtask": "Move pitcher between wine glass and tall glass",
+        "verb": "move",
+        "object": "pitcher",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 157.5,
+      "end": 160.5,
+      "labels": {
+        "subtask": "Close pitcher lid",
+        "verb": "close",
+        "object": "pitcher lid",
+        "target": "pitcher",
+        "hand": "left"
+      }
+    }
+  ]
+}

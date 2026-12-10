@@ -1,0 +1,148 @@
+{
+  "episode_id": "homer_4",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "labels": {
+        "subtask": "Wipe top surface of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 10.0,
+      "end": 23.0,
+      "labels": {
+        "subtask": "Wipe front and sides of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand front and sides",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 23.5,
+      "end": 26.0,
+      "labels": {
+        "subtask": "Open top drawer of nightstand",
+        "verb": "open",
+        "object": "top drawer",
+        "target": "nightstand",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 26.5,
+      "end": 44.5,
+      "labels": {
+        "subtask": "Wipe inside of top drawer with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top drawer interior",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 45.0,
+      "end": 46.0,
+      "labels": {
+        "subtask": "Close top drawer of nightstand",
+        "verb": "close",
+        "object": "top drawer",
+        "target": "nightstand",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 46.5,
+      "end": 54.0,
+      "labels": {
+        "subtask": "Wipe top surface of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 54.5,
+      "end": 59.5,
+      "labels": {
+        "subtask": "Fold cloth on nightstand",
+        "verb": "fold",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 60.0,
+      "end": 65.5,
+      "labels": {
+        "subtask": "Wipe top surface of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 66.0,
+      "end": 78.5,
+      "labels": {
+        "subtask": "Wipe front and sides of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand front and sides",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 79.0,
+      "end": 87.0,
+      "labels": {
+        "subtask": "Wipe top drawer handle with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "top drawer handle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 87.5,
+      "end": 115.0,
+      "labels": {
+        "subtask": "Wipe top surface of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 115.5,
+      "end": 119.5,
+      "labels": {
+        "subtask": "Wipe front of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand front",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 120.0,
+      "end": 129.5,
+      "labels": {
+        "subtask": "Wipe top surface of nightstand with cloth",
+        "verb": "wipe",
+        "object": "cloth",
+        "target": "nightstand top",
+        "hand": "both"
+      }
+    }
+  ]
+}

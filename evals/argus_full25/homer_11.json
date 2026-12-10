@@ -1,0 +1,434 @@
+{
+  "episode_id": "homer_11",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 3.0,
+      "labels": {
+        "subtask": "Pick up front-left grain jar from tray",
+        "verb": "pick up",
+        "object": "front-left grain jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 3.0,
+      "end": 6.5,
+      "labels": {
+        "subtask": "Unscrew lid of front-left grain jar",
+        "verb": "unscrew",
+        "object": "lid",
+        "target": "front-left grain jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 7.5,
+      "end": 12.0,
+      "labels": {
+        "subtask": "Screw lid onto front-left grain jar",
+        "verb": "screw",
+        "object": "lid",
+        "target": "front-left grain jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 12.0,
+      "end": 13.5,
+      "labels": {
+        "subtask": "Place front-left grain jar on tray",
+        "verb": "place",
+        "object": "front-left grain jar",
+        "target": "tray",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 14.5,
+      "end": 15.5,
+      "labels": {
+        "subtask": "Pick up front-middle powder jar from tray",
+        "verb": "pick up",
+        "object": "front-middle powder jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 22.5,
+      "end": 24.0,
+      "labels": {
+        "subtask": "Place front-middle powder jar on tray",
+        "verb": "place",
+        "object": "front-middle powder jar",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 24.5,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Pick up front-right bean jar from tray",
+        "verb": "pick up",
+        "object": "front-right bean jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 25.5,
+      "end": 28.0,
+      "labels": {
+        "subtask": "Unscrew lid of front-right bean jar",
+        "verb": "unscrew",
+        "object": "lid",
+        "target": "front-right bean jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 29.0,
+      "end": 32.5,
+      "labels": {
+        "subtask": "Screw lid onto front-right bean jar",
+        "verb": "screw",
+        "object": "lid",
+        "target": "front-right bean jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 32.5,
+      "end": 34.0,
+      "labels": {
+        "subtask": "Place front-right bean jar on tray",
+        "verb": "place",
+        "object": "front-right bean jar",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 34.5,
+      "end": 36.5,
+      "labels": {
+        "subtask": "Pick up pink-sleeved water bottle from tray",
+        "verb": "pick up",
+        "object": "pink-sleeved water bottle",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 36.5,
+      "end": 41.5,
+      "labels": {
+        "subtask": "Unscrew cap of pink-sleeved water bottle",
+        "verb": "unscrew",
+        "object": "cap",
+        "target": "pink-sleeved water bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 43.0,
+      "end": 48.5,
+      "labels": {
+        "subtask": "Screw cap onto pink-sleeved water bottle",
+        "verb": "screw",
+        "object": "cap",
+        "target": "pink-sleeved water bottle",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 48.5,
+      "end": 50.5,
+      "labels": {
+        "subtask": "Place pink-sleeved water bottle on tray",
+        "verb": "place",
+        "object": "pink-sleeved water bottle",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 52.0,
+      "end": 54.0,
+      "labels": {
+        "subtask": "Pick up orange-lid container from tray",
+        "verb": "pick up",
+        "object": "orange-lid container",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 54.5,
+      "end": 59.5,
+      "labels": {
+        "subtask": "Unscrew orange lid of container",
+        "verb": "unscrew",
+        "object": "orange lid",
+        "target": "orange-lid container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 63.5,
+      "end": 68.0,
+      "labels": {
+        "subtask": "Stir white powder with orange spoon in container",
+        "verb": "stir",
+        "object": "white powder",
+        "target": "orange-lid container",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 68.5,
+      "end": 74.0,
+      "labels": {
+        "subtask": "Screw orange lid onto container",
+        "verb": "screw",
+        "object": "orange lid",
+        "target": "orange-lid container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 74.5,
+      "end": 76.0,
+      "labels": {
+        "subtask": "Place orange-lid container on tray",
+        "verb": "place",
+        "object": "orange-lid container",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 77.5,
+      "end": 80.0,
+      "labels": {
+        "subtask": "Pick up green-lid jar from tray",
+        "verb": "pick up",
+        "object": "green-lid jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 80.0,
+      "end": 82.5,
+      "labels": {
+        "subtask": "Unscrew green lid of jar",
+        "verb": "unscrew",
+        "object": "green lid",
+        "target": "green-lid jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 83.5,
+      "end": 89.0,
+      "labels": {
+        "subtask": "Stir white powder with metal spoon in green-lid jar",
+        "verb": "stir",
+        "object": "white powder",
+        "target": "green-lid jar",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 89.5,
+      "end": 94.5,
+      "labels": {
+        "subtask": "Screw green lid onto jar",
+        "verb": "screw",
+        "object": "green lid",
+        "target": "green-lid jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 94.5,
+      "end": 96.5,
+      "labels": {
+        "subtask": "Place green-lid jar on tray",
+        "verb": "place",
+        "object": "green-lid jar",
+        "target": "tray",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 96.5,
+      "end": 98.5,
+      "labels": {
+        "subtask": "Pick up front-right bean jar from tray",
+        "verb": "pick up",
+        "object": "front-right bean jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 98.5,
+      "end": 100.5,
+      "labels": {
+        "subtask": "Unscrew lid of front-right bean jar",
+        "verb": "unscrew",
+        "object": "lid",
+        "target": "front-right bean jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 101.5,
+      "end": 104.5,
+      "labels": {
+        "subtask": "Touch brown beans inside front-right jar",
+        "verb": "touch",
+        "object": "brown beans",
+        "target": "front-right bean jar",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 105.0,
+      "end": 108.5,
+      "labels": {
+        "subtask": "Screw lid onto front-right bean jar",
+        "verb": "screw",
+        "object": "lid",
+        "target": "front-right bean jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 108.5,
+      "end": 109.5,
+      "labels": {
+        "subtask": "Place front-right bean jar on tray",
+        "verb": "place",
+        "object": "front-right bean jar",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 110.0,
+      "end": 111.0,
+      "labels": {
+        "subtask": "Pick up front-middle powder jar from tray",
+        "verb": "pick up",
+        "object": "front-middle powder jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 111.0,
+      "end": 112.0,
+      "labels": {
+        "subtask": "Unscrew lid of front-middle powder jar",
+        "verb": "unscrew",
+        "object": "lid",
+        "target": "front-middle powder jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 113.0,
+      "end": 114.5,
+      "labels": {
+        "subtask": "Touch powder inside front-middle jar",
+        "verb": "touch",
+        "object": "powder",
+        "target": "front-middle powder jar",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 115.0,
+      "end": 117.0,
+      "labels": {
+        "subtask": "Screw lid onto front-middle powder jar",
+        "verb": "screw",
+        "object": "lid",
+        "target": "front-middle powder jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 117.5,
+      "end": 118.5,
+      "labels": {
+        "subtask": "Place front-middle powder jar on tray",
+        "verb": "place",
+        "object": "front-middle powder jar",
+        "target": "tray",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 118.5,
+      "end": 119.5,
+      "labels": {
+        "subtask": "Pick up front-left grain jar from tray",
+        "verb": "pick up",
+        "object": "front-left grain jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 119.5,
+      "end": 121.0,
+      "labels": {
+        "subtask": "Unscrew lid of front-left grain jar",
+        "verb": "unscrew",
+        "object": "lid",
+        "target": "front-left grain jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 122.0,
+      "end": 124.5,
+      "labels": {
+        "subtask": "Touch brown grains inside front-left jar",
+        "verb": "touch",
+        "object": "brown grains",
+        "target": "front-left grain jar",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 124.5,
+      "end": 128.0,
+      "labels": {
+        "subtask": "Screw lid onto front-left grain jar",
+        "verb": "screw",
+        "object": "lid",
+        "target": "front-left grain jar",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 128.0,
+      "end": 129.5,
+      "labels": {
+        "subtask": "Place front-left grain jar on tray",
+        "verb": "place",
+        "object": "front-left grain jar",
+        "target": "tray",
+        "hand": "both"
+      }
+    }
+  ]
+}

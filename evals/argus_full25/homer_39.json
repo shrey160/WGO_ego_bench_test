@@ -1,0 +1,269 @@
+{
+  "episode_id": "homer_39",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.5,
+      "labels": {
+        "subtask": "Move metal cup to left edge of countertop",
+        "verb": "move",
+        "object": "metal cup",
+        "target": "left edge of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 0.5,
+      "end": 14.0,
+      "labels": {
+        "subtask": "Wipe countertop around fruit basket and utensils with cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 2.0,
+      "end": 5.0,
+      "labels": {
+        "subtask": "Move fruit basket toward rear of countertop",
+        "verb": "move",
+        "object": "fruit basket",
+        "target": "rear of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 5.5,
+      "end": 6.5,
+      "labels": {
+        "subtask": "Pick up small metal cup from rear countertop",
+        "verb": "pick up",
+        "object": "metal cup",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 13.5,
+      "end": 14.5,
+      "labels": {
+        "subtask": "Place small metal cup back on rear countertop",
+        "verb": "place",
+        "object": "metal cup",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 15.0,
+      "end": 15.5,
+      "labels": {
+        "subtask": "Pick up yellow jar from rear countertop",
+        "verb": "pick up",
+        "object": "yellow jar",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 15.5,
+      "end": 18.0,
+      "labels": {
+        "subtask": "Wipe countertop under yellow jar with cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 17.5,
+      "end": 18.5,
+      "labels": {
+        "subtask": "Place yellow jar back on rear countertop",
+        "verb": "place",
+        "object": "yellow jar",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 18.5,
+      "end": 19.5,
+      "labels": {
+        "subtask": "Move round metal container to left side of countertop",
+        "verb": "move",
+        "object": "metal container",
+        "target": "left side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 20.0,
+      "end": 21.5,
+      "labels": {
+        "subtask": "Move blue-lidded jar to left side of countertop",
+        "verb": "move",
+        "object": "blue-lidded jar",
+        "target": "left side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 22.0,
+      "end": 24.5,
+      "labels": {
+        "subtask": "Pick up small metal bowl from rear-right countertop",
+        "verb": "pick up",
+        "object": "metal bowl",
+        "target": "rear-right countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 24.5,
+      "end": 26.5,
+      "labels": {
+        "subtask": "Wipe rear-right countertop with cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 26.0,
+      "end": 27.0,
+      "labels": {
+        "subtask": "Place small metal bowl back on rear-right countertop",
+        "verb": "place",
+        "object": "metal bowl",
+        "target": "rear-right countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 27.5,
+      "end": 29.5,
+      "labels": {
+        "subtask": "Place round metal container back on rear countertop",
+        "verb": "place",
+        "object": "metal container",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 27.5,
+      "end": 36.5,
+      "labels": {
+        "subtask": "Wipe center and right countertop with cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 30.0,
+      "end": 31.0,
+      "labels": {
+        "subtask": "Place blue-lidded jar back on rear countertop",
+        "verb": "place",
+        "object": "blue-lidded jar",
+        "target": "rear countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 31.0,
+      "end": 32.5,
+      "labels": {
+        "subtask": "Move metal tongs to left side of countertop",
+        "verb": "move",
+        "object": "metal tongs",
+        "target": "left side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 34.0,
+      "end": 35.5,
+      "labels": {
+        "subtask": "Move red-handled lighter to left side of countertop",
+        "verb": "move",
+        "object": "lighter",
+        "target": "left side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 37.0,
+      "end": 39.5,
+      "labels": {
+        "subtask": "Move rolling board and rolling pin to upper-middle countertop",
+        "verb": "move",
+        "object": "rolling board and rolling pin",
+        "target": "upper-middle countertop",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 39.5,
+      "end": 46.5,
+      "labels": {
+        "subtask": "Wipe right side of countertop near stovetop with cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 44.0,
+      "end": 45.5,
+      "labels": {
+        "subtask": "Lift wooden stand while wiping underneath",
+        "verb": "lift",
+        "object": "wooden stand",
+        "target": "countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 46.5,
+      "end": 53.0,
+      "labels": {
+        "subtask": "Wipe front edge of countertop with cloth",
+        "verb": "wipe",
+        "object": "front edge of countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 53.5,
+      "end": 56.5,
+      "labels": {
+        "subtask": "Unfold and refold cleaning cloth",
+        "verb": "fold",
+        "object": "cloth",
+        "target": "hands",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 56.5,
+      "end": 60.5,
+      "labels": {
+        "subtask": "Wipe countertop and front edge with refolded cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "right"
+      }
+    }
+  ]
+}

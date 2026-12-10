@@ -1,0 +1,68 @@
+{
+  "id": "homer_5",
+  "instruction": "use a cloth to dust white shelf",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 4.659,
+      "subtask": "wipe the the top of white shelf with a purple cloth"
+    },
+    {
+      "start_sec": 4.659,
+      "end_sec": 11.063,
+      "subtask": "wipe the the middle of white shelf with a purple cloth"
+    },
+    {
+      "start_sec": 11.063,
+      "end_sec": 20.097,
+      "subtask": "wipe the top of white shelf between blue goblet and magazine with purple cloth"
+    },
+    {
+      "start_sec": 20.097,
+      "end_sec": 28.563,
+      "subtask": "wipe the the top of white shelf with a purple cloth"
+    },
+    {
+      "start_sec": 28.563,
+      "end_sec": 43.823,
+      "subtask": "wipe the middle shelf of the white table with a purple cloth"
+    },
+    {
+      "start_sec": 43.823,
+      "end_sec": 67.989,
+      "subtask": "wipe the the top of white shelf with a purple cloth"
+    },
+    {
+      "start_sec": 67.989,
+      "end_sec": 73.796,
+      "subtask": "wipe the middle shelf of the white cabinet with a purple cloth"
+    },
+    {
+      "start_sec": 73.796,
+      "end_sec": 90.785,
+      "subtask": "wipe the white shelf surface around the decorative items with a purple cloth"
+    },
+    {
+      "start_sec": 90.785,
+      "end_sec": 107.363,
+      "subtask": "wipe the middle shelf of the white cabinet with a purple cloth"
+    },
+    {
+      "start_sec": 107.363,
+      "end_sec": 129.465,
+      "subtask": "wipe the white shelf surface with a purple cloth"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 59,
+    "local_reannotation_saved_at_unix": 1782483133.715023,
+    "num_segments": 10,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/103_Dusting%20surfaces_WhatsApp%20Video%202026-03-07%20at%2014.04.56.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_5.mp4",
+  "video_bytes": 18816444
+}

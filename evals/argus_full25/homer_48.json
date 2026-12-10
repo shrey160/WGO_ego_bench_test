@@ -1,0 +1,148 @@
+{
+  "episode_id": "homer_48",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.5,
+      "labels": {
+        "subtask": "Move green-lid container to upper shelf",
+        "verb": "move",
+        "object": "green-lid container",
+        "target": "upper shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 5.5,
+      "end": 8.5,
+      "labels": {
+        "subtask": "Stack green-lid container on green-lid container",
+        "verb": "stack",
+        "object": "green-lid container",
+        "target": "green-lid container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 10.0,
+      "end": 13.0,
+      "labels": {
+        "subtask": "Stack green-lid container on green-lid container stack",
+        "verb": "stack",
+        "object": "green-lid container",
+        "target": "green-lid container stack",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 15.0,
+      "end": 17.5,
+      "labels": {
+        "subtask": "Move rectangular plastic container to upper shelf",
+        "verb": "move",
+        "object": "rectangular plastic container",
+        "target": "upper shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 19.0,
+      "end": 21.5,
+      "labels": {
+        "subtask": "Stack rectangular plastic container on plastic container",
+        "verb": "stack",
+        "object": "rectangular plastic container",
+        "target": "plastic container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 23.5,
+      "end": 27.0,
+      "labels": {
+        "subtask": "Stack rectangular plastic container on plastic container stack",
+        "verb": "stack",
+        "object": "rectangular plastic container",
+        "target": "plastic container stack",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 28.5,
+      "end": 33.0,
+      "labels": {
+        "subtask": "Stack yellow-lid container on plastic container stack",
+        "verb": "stack",
+        "object": "yellow-lid container",
+        "target": "plastic container stack",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 34.5,
+      "end": 38.0,
+      "labels": {
+        "subtask": "Move small white container to upper shelf",
+        "verb": "move",
+        "object": "small white container",
+        "target": "upper shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 39.5,
+      "end": 42.5,
+      "labels": {
+        "subtask": "Place brown-lid jar on counter",
+        "verb": "place",
+        "object": "brown-lid jar",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 42.5,
+      "end": 44.0,
+      "labels": {
+        "subtask": "Place yellow-lid round container on counter",
+        "verb": "place",
+        "object": "yellow-lid round container",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 44.5,
+      "end": 46.5,
+      "labels": {
+        "subtask": "Stack round clear container on small white container",
+        "verb": "stack",
+        "object": "round clear container",
+        "target": "small white container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 47.0,
+      "end": 49.5,
+      "labels": {
+        "subtask": "Stack yellow-lid round container on round clear container",
+        "verb": "stack",
+        "object": "yellow-lid round container",
+        "target": "round clear container",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 51.0,
+      "end": 54.0,
+      "labels": {
+        "subtask": "Stack brown-lid jar on yellow-lid round container",
+        "verb": "stack",
+        "object": "brown-lid jar",
+        "target": "yellow-lid round container",
+        "hand": "both"
+      }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "episode_id": "homer_59",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 5.0,
+      "end": 10.5,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 12.0,
+      "end": 17.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 18.5,
+      "end": 25.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 26.0,
+      "end": 31.5,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 33.0,
+      "end": 37.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 38.5,
+      "end": 43.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 44.0,
+      "end": 47.5,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 48.5,
+      "end": 53.0,
+      "labels": {
+        "subtask": "Place books from box onto shelf",
+        "verb": "place",
+        "object": "books",
+        "target": "shelf",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 54.0,
+      "end": 57.5,
+      "labels": {
+        "subtask": "Place book from box onto shelf",
+        "verb": "place",
+        "object": "book",
+        "target": "shelf",
+        "hand": "both"
+      }
+    }
+  ]
+}

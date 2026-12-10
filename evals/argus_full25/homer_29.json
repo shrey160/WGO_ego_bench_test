@@ -1,0 +1,115 @@
+{
+  "episode_id": "homer_29",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 2.5,
+      "labels": {
+        "subtask": "Pick up onion and knife from counter",
+        "verb": "pick up",
+        "object": "onion and knife",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 2.5,
+      "end": 10.5,
+      "labels": {
+        "subtask": "Cut ends off onion",
+        "verb": "cut",
+        "object": "onion ends",
+        "target": "onion",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 10.5,
+      "end": 29.5,
+      "labels": {
+        "subtask": "Peel skin off onion",
+        "verb": "peel",
+        "object": "onion skin",
+        "target": "onion",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "labels": {
+        "subtask": "Place onion and knife on cutting board",
+        "verb": "place",
+        "object": "onion and knife",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 31.5,
+      "end": 37.5,
+      "labels": {
+        "subtask": "Gather and discard onion peels into trash bin",
+        "verb": "discard",
+        "object": "onion peels",
+        "target": "trash bin",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 39.5,
+      "end": 40.5,
+      "labels": {
+        "subtask": "Pick up knife from cutting board",
+        "verb": "pick up",
+        "object": "knife",
+        "target": "cutting board",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 40.5,
+      "end": 73.5,
+      "labels": {
+        "subtask": "Dice onion on cutting board",
+        "verb": "dice",
+        "object": "onion",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 73.5,
+      "end": 76.0,
+      "labels": {
+        "subtask": "Lift cutting board over bowl",
+        "verb": "lift",
+        "object": "cutting board",
+        "target": "bowl",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 76.0,
+      "end": 82.0,
+      "labels": {
+        "subtask": "Scrape diced onion from cutting board into bowl",
+        "verb": "scrape",
+        "object": "diced onion",
+        "target": "bowl",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 82.0,
+      "end": 84.0,
+      "labels": {
+        "subtask": "Place cutting board and knife on counter",
+        "verb": "place",
+        "object": "cutting board and knife",
+        "target": "counter",
+        "hand": "both"
+      }
+    }
+  ]
+}

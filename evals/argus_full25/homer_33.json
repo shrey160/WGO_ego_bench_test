@@ -1,0 +1,115 @@
+{
+  "episode_id": "homer_33",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.5,
+      "labels": {
+        "subtask": "Pick up knife from cutting board",
+        "verb": "pick up",
+        "object": "knife",
+        "target": "cutting board",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "labels": {
+        "subtask": "Pick up onion from cutting board",
+        "verb": "pick up",
+        "object": "onion",
+        "target": "cutting board",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 6.5,
+      "end": 12.0,
+      "labels": {
+        "subtask": "Cut off first end of onion and place on counter",
+        "verb": "cut off",
+        "object": "onion end",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 12.5,
+      "end": 17.5,
+      "labels": {
+        "subtask": "Cut off second end of onion and place on counter",
+        "verb": "cut off",
+        "object": "onion end",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 18.0,
+      "end": 41.5,
+      "labels": {
+        "subtask": "Peel outer skin from onion using knife and discard on counter",
+        "verb": "peel",
+        "object": "onion skin",
+        "target": "counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 42.0,
+      "end": 48.0,
+      "labels": {
+        "subtask": "Cut peeled onion in half with knife",
+        "verb": "cut",
+        "object": "onion",
+        "target": "onion",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 48.0,
+      "end": 50.0,
+      "labels": {
+        "subtask": "Place both onion halves flat-side down on cutting board",
+        "verb": "place",
+        "object": "onion halves",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 50.5,
+      "end": 63.5,
+      "labels": {
+        "subtask": "Slice left onion half lengthwise on cutting board",
+        "verb": "slice",
+        "object": "onion half",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 63.5,
+      "end": 64.5,
+      "labels": {
+        "subtask": "Rotate sliced onion half on cutting board",
+        "verb": "rotate",
+        "object": "onion half",
+        "target": "cutting board",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 65.0,
+      "end": 71.5,
+      "labels": {
+        "subtask": "Dice rotated onion half crosswise on cutting board",
+        "verb": "dice",
+        "object": "onion half",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    }
+  ]
+}

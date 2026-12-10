@@ -1,0 +1,93 @@
+{
+  "episode_id": "homer_10",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 43.0,
+      "labels": {
+        "subtask": "wipe the countertop with the cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 43.0,
+      "end": 46.0,
+      "labels": {
+        "subtask": "lift and set down the placemat on the countertop",
+        "verb": "lift",
+        "object": "placemat",
+        "target": "countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 46.0,
+      "end": 67.5,
+      "labels": {
+        "subtask": "wipe the countertop with the cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 67.5,
+      "end": 70.0,
+      "labels": {
+        "subtask": "move the placemat to the right side of the countertop",
+        "verb": "move",
+        "object": "placemat",
+        "target": "right side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 70.0,
+      "end": 82.5,
+      "labels": {
+        "subtask": "wipe the left side of the countertop with the cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 82.5,
+      "end": 85.0,
+      "labels": {
+        "subtask": "slide the placemat back to the left side of the countertop",
+        "verb": "slide",
+        "object": "placemat",
+        "target": "left side of countertop",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 85.0,
+      "end": 108.5,
+      "labels": {
+        "subtask": "wipe the right side of the countertop with the cloth",
+        "verb": "wipe",
+        "object": "countertop",
+        "target": "cloth",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 111.0,
+      "end": 120.5,
+      "labels": {
+        "subtask": "wipe the stovetop with the cloth",
+        "verb": "wipe",
+        "object": "stovetop",
+        "target": "cloth",
+        "hand": "both"
+      }
+    }
+  ]
+}

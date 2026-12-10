@@ -1,0 +1,118 @@
+{
+  "id": "homer_59",
+  "instruction": "Record yourself picking a single item from a home shelf, bookcase, or closet. Show the full reach-and-grab motion with your hands visible.",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.016,
+      "subtask": "pick up the three books next to the case with books"
+    },
+    {
+      "start_sec": 1.016,
+      "end_sec": 4.418,
+      "subtask": "place them three books on to the empty shelf"
+    },
+    {
+      "start_sec": 4.418,
+      "end_sec": 7.047,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 7.047,
+      "end_sec": 11.323,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 11.323,
+      "end_sec": 13.675,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 13.675,
+      "end_sec": 17.65,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 17.65,
+      "end_sec": 20.316,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 20.316,
+      "end_sec": 25.406,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 25.406,
+      "end_sec": 27.489,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 27.489,
+      "end_sec": 32.377,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 32.377,
+      "end_sec": 34.128,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 34.128,
+      "end_sec": 37.998,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 37.998,
+      "end_sec": 39.971,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 39.971,
+      "end_sec": 43.802,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 43.802,
+      "end_sec": 45.551,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 45.551,
+      "end_sec": 48.249,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 48.249,
+      "end_sec": 50.065,
+      "subtask": "pick the first three books from the case, starting from the left"
+    },
+    {
+      "start_sec": 50.065,
+      "end_sec": 53.427,
+      "subtask": "place the three books onto the shelf right next to existing books"
+    },
+    {
+      "start_sec": 53.427,
+      "end_sec": 54.847,
+      "subtask": "pick the book from the case"
+    },
+    {
+      "start_sec": 54.847,
+      "end_sec": 57.977,
+      "subtask": "place the book onto the shelf right next to existing books"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 87,
+    "local_reannotation_saved_at_unix": 1782490208.327112,
+    "num_segments": 20,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/25_Picking%20a%20single%20item%20off%20a%20shelf%20%28home%29_20260307_135932.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_59.mp4",
+  "video_bytes": 68691908
+}

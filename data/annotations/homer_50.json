@@ -1,0 +1,153 @@
+{
+  "id": "homer_50",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 2.428,
+      "subtask": "pick up the black tire"
+    },
+    {
+      "start_sec": 2.428,
+      "end_sec": 3.806,
+      "subtask": "push a black tire onto the right-back wheel hub of the yellow toy excavator"
+    },
+    {
+      "start_sec": 3.806,
+      "end_sec": 4.779,
+      "subtask": "pick up the orange screw"
+    },
+    {
+      "start_sec": 4.779,
+      "end_sec": 7.517,
+      "subtask": "secure the black wheel with the orange screw"
+    },
+    {
+      "start_sec": 7.517,
+      "end_sec": 8.412,
+      "subtask": "pick up the green screwdriver"
+    },
+    {
+      "start_sec": 8.412,
+      "end_sec": 15.144,
+      "subtask": "use a green screwdriver to tighten the screw on the toy excavator's wheel"
+    },
+    {
+      "start_sec": 15.144,
+      "end_sec": 15.467,
+      "subtask": "place the green screwdriver on the table right next to screws"
+    },
+    {
+      "start_sec": 15.467,
+      "end_sec": 15.87,
+      "subtask": "pick up the black tire"
+    },
+    {
+      "start_sec": 15.87,
+      "end_sec": 17.263,
+      "subtask": "push a black tire onto the right-front wheel hub of the yellow toy excavator"
+    },
+    {
+      "start_sec": 17.263,
+      "end_sec": 17.886,
+      "subtask": "pick up the orange screw"
+    },
+    {
+      "start_sec": 17.886,
+      "end_sec": 20.17,
+      "subtask": "secure the black wheel with the orange screw"
+    },
+    {
+      "start_sec": 20.17,
+      "end_sec": 20.53,
+      "subtask": "pick up the green screwdriver"
+    },
+    {
+      "start_sec": 20.53,
+      "end_sec": 25.483,
+      "subtask": "use a green screwdriver to tighten the screw on the toy excavator's wheel"
+    },
+    {
+      "start_sec": 25.483,
+      "end_sec": 25.723,
+      "subtask": "place the green screwdriver on the table right next to screws"
+    },
+    {
+      "start_sec": 25.723,
+      "end_sec": 26.675,
+      "subtask": "pick up the black tire"
+    },
+    {
+      "start_sec": 26.675,
+      "end_sec": 29.438,
+      "subtask": "push a black tire onto the left-back wheel hub of the yellow toy excavator"
+    },
+    {
+      "start_sec": 29.438,
+      "end_sec": 29.718,
+      "subtask": "pick up the orange screw"
+    },
+    {
+      "start_sec": 29.718,
+      "end_sec": 31.66,
+      "subtask": "secure the black wheel with the orange screw"
+    },
+    {
+      "start_sec": 31.66,
+      "end_sec": 31.93,
+      "subtask": "pick up the green screwdriver"
+    },
+    {
+      "start_sec": 31.93,
+      "end_sec": 35.547,
+      "subtask": "use a green screwdriver to tighten the screw on the toy excavator's wheel"
+    },
+    {
+      "start_sec": 35.547,
+      "end_sec": 35.74,
+      "subtask": "place the green screwdriver on the table right next to screws"
+    },
+    {
+      "start_sec": 35.74,
+      "end_sec": 36.226,
+      "subtask": "pick up the black tire"
+    },
+    {
+      "start_sec": 36.226,
+      "end_sec": 38.084,
+      "subtask": "push a black tire onto the left-front wheel hub of the yellow toy excavator"
+    },
+    {
+      "start_sec": 38.084,
+      "end_sec": 38.412,
+      "subtask": "pick up the orange screw"
+    },
+    {
+      "start_sec": 38.412,
+      "end_sec": 39.944,
+      "subtask": "secure the black wheel with the orange screw"
+    },
+    {
+      "start_sec": 39.944,
+      "end_sec": 40.425,
+      "subtask": "pick up the green screwdriver"
+    },
+    {
+      "start_sec": 40.425,
+      "end_sec": 46.48,
+      "subtask": "tighten the screw on the wheel of the yellow toy excavator using a green screwdriver"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 95,
+    "local_reannotation_saved_at_unix": 1782493555.065303,
+    "num_segments": 27,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/9_Assembling%20small%20parts%20%28LEGO%2C%20screws%2C%20connector%20pins%29_small%20toy.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_50.mp4",
+  "video_bytes": 7301658
+}

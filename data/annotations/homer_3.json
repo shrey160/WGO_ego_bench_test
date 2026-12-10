@@ -1,0 +1,63 @@
+{
+  "id": "homer_3",
+  "instruction": "use a spoon to stir contents in a bowl",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 3.285,
+      "subtask": "pick up the green bag with brown powder"
+    },
+    {
+      "start_sec": 3.285,
+      "end_sec": 8.841,
+      "subtask": "pour brown powder from the green bag into the metal pan"
+    },
+    {
+      "start_sec": 8.841,
+      "end_sec": 10.572,
+      "subtask": "new subtask"
+    },
+    {
+      "start_sec": 10.572,
+      "end_sec": 12.296,
+      "subtask": "pick up the blue-shite cup from the left side of the table"
+    },
+    {
+      "start_sec": 12.296,
+      "end_sec": 17.648,
+      "subtask": "pour water from the blue-white cup into the pan"
+    },
+    {
+      "start_sec": 17.648,
+      "end_sec": 18.597,
+      "subtask": "place the blue cup on the left side of the table"
+    },
+    {
+      "start_sec": 18.597,
+      "end_sec": 19.856,
+      "subtask": "pick up a white spatula"
+    },
+    {
+      "start_sec": 19.856,
+      "end_sec": 131.898,
+      "subtask": "stir the brown liquid in the pan using a white spatula"
+    },
+    {
+      "start_sec": 131.898,
+      "end_sec": 135.747,
+      "subtask": "place the pan containing orange liquid onto the black stovetop"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 64,
+    "local_reannotation_saved_at_unix": 1782483515.3551092,
+    "num_segments": 9,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/59_Stirring%20or%20mixing%20in%20a%20bowl_WhatsApp%20Video%202026-03-06%20at%208.03.59%20PM.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_3.mp4",
+  "video_bytes": 25892105
+}

@@ -1,0 +1,113 @@
+{
+  "id": "homer_38",
+  "instruction": "set a table",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.856,
+      "subtask": "pick up the stack of white plates from the counter"
+    },
+    {
+      "start_sec": 1.856,
+      "end_sec": 8.226,
+      "subtask": "place the bottom plate from the stack one to the head of table closer to you"
+    },
+    {
+      "start_sec": 8.226,
+      "end_sec": 11.945,
+      "subtask": "place the bottom white plate on the table in front of the nearest chair to the right"
+    },
+    {
+      "start_sec": 11.945,
+      "end_sec": 15.133,
+      "subtask": "place the bottom white plate on the table in front of the nearest chair to the right"
+    },
+    {
+      "start_sec": 15.133,
+      "end_sec": 18.054,
+      "subtask": "place the bottom white plate to the head of table closer to you"
+    },
+    {
+      "start_sec": 18.054,
+      "end_sec": 25.226,
+      "subtask": "pick up four empty glasses from the kitchen counter"
+    },
+    {
+      "start_sec": 25.226,
+      "end_sec": 31.335,
+      "subtask": "place the bottom inglass in your left hand to the center of the table"
+    },
+    {
+      "start_sec": 31.335,
+      "end_sec": 33.726,
+      "subtask": "place the glass in your left hand right next to the glass on the table"
+    },
+    {
+      "start_sec": 33.726,
+      "end_sec": 37.976,
+      "subtask": "place the bottom glass in your right hand on the table above to the plate in front of you"
+    },
+    {
+      "start_sec": 37.976,
+      "end_sec": 40.101,
+      "subtask": "place the glass in your right hand on the table above to the plate at seating to your right"
+    },
+    {
+      "start_sec": 40.101,
+      "end_sec": 49.487,
+      "subtask": "pull open the cutlery drawer under the kitchen counter"
+    },
+    {
+      "start_sec": 49.487,
+      "end_sec": 53.995,
+      "subtask": "pick up the two wooden-handled knives"
+    },
+    {
+      "start_sec": 53.995,
+      "end_sec": 57.714,
+      "subtask": "pick up two steel knives"
+    },
+    {
+      "start_sec": 57.714,
+      "end_sec": 63.823,
+      "subtask": "pick up four steel forks"
+    },
+    {
+      "start_sec": 63.823,
+      "end_sec": 67.011,
+      "subtask": "slide the cutlery drawer closed"
+    },
+    {
+      "start_sec": 67.011,
+      "end_sec": 74.979,
+      "subtask": "place a knife and a fork on either side of the plate on at the head of the table"
+    },
+    {
+      "start_sec": 74.979,
+      "end_sec": 79.494,
+      "subtask": "place a knife and a fork on either side of the plate at the seating to your right"
+    },
+    {
+      "start_sec": 79.494,
+      "end_sec": 83.479,
+      "subtask": "place a knife and a fork on either side of the plate  at the seating to your right"
+    },
+    {
+      "start_sec": 83.479,
+      "end_sec": 90.79,
+      "subtask": "place a knife and a fork on either side of the plate  at the seating to your right"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 83,
+    "local_reannotation_saved_at_unix": 1782488915.839794,
+    "num_segments": 19,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_027_Setting%20a%20table%20%28plates%2C%20cutlery%2C%20glasses%29_PXL_20260307_105048596.TS~3.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_38.mp4",
+  "video_bytes": 98515620
+}

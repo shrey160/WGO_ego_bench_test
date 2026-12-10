@@ -1,0 +1,223 @@
+{
+  "id": "homer_11",
+  "instruction": "open, inspect and close all containers, bottles and jars in front of you",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 3.421,
+      "subtask": "pick up small jar containing coffee beans from the bottom left of the tray"
+    },
+    {
+      "start_sec": 3.421,
+      "end_sec": 7.485,
+      "subtask": "unscrew and remove the pink lid from the jar you are holding"
+    },
+    {
+      "start_sec": 7.485,
+      "end_sec": 11.992,
+      "subtask": "close small jar containing coffee beans in your hand with the pink lid you are holding"
+    },
+    {
+      "start_sec": 11.992,
+      "end_sec": 13.741,
+      "subtask": "place the small jar with a pink lid you are holding on the left bottom side of tray"
+    },
+    {
+      "start_sec": 13.741,
+      "end_sec": 17.463,
+      "subtask": "pick up the plastic jar containing white powder from bottom middle of the table"
+    },
+    {
+      "start_sec": 17.463,
+      "end_sec": 20.231,
+      "subtask": "unscrew the pink lid from the jar you are holding"
+    },
+    {
+      "start_sec": 20.231,
+      "end_sec": 22.818,
+      "subtask": "screw in the pink lid onto the jar you are holding"
+    },
+    {
+      "start_sec": 22.818,
+      "end_sec": 24.195,
+      "subtask": "place the small jar in your hand between the two jars with coffee beans on tray"
+    },
+    {
+      "start_sec": 24.195,
+      "end_sec": 25.691,
+      "subtask": "pick up the plastic jar containing beans from right bottom of the table"
+    },
+    {
+      "start_sec": 25.691,
+      "end_sec": 28.875,
+      "subtask": "unscrew and remove the pink lid from the jar you are holding"
+    },
+    {
+      "start_sec": 28.875,
+      "end_sec": 33.016,
+      "subtask": "close small jar containing coffee beans in your hand with the pink lid you are holding"
+    },
+    {
+      "start_sec": 33.016,
+      "end_sec": 34.476,
+      "subtask": "place the small jar with a pink lid in your hand on the bottom right side of tray"
+    },
+    {
+      "start_sec": 34.476,
+      "end_sec": 36.78,
+      "subtask": "pick up the pink and black bottle from the table"
+    },
+    {
+      "start_sec": 36.78,
+      "end_sec": 42.037,
+      "subtask": "open the bottle you are holding"
+    },
+    {
+      "start_sec": 42.037,
+      "end_sec": 48.539,
+      "subtask": "close the black-pink bottle you are holding"
+    },
+    {
+      "start_sec": 48.539,
+      "end_sec": 51.786,
+      "subtask": "place the pink-black bottle to the top right of tray"
+    },
+    {
+      "start_sec": 51.786,
+      "end_sec": 54.864,
+      "subtask": "pick up the orange floral container"
+    },
+    {
+      "start_sec": 54.864,
+      "end_sec": 61.774,
+      "subtask": "unscrew the lid from the container you are holding"
+    },
+    {
+      "start_sec": 61.774,
+      "end_sec": 68.382,
+      "subtask": "scoop white powder from the clear container using an orange measuring spoon"
+    },
+    {
+      "start_sec": 68.382,
+      "end_sec": 74.207,
+      "subtask": "press the orange lid onto the clear plastic container to close it"
+    },
+    {
+      "start_sec": 74.207,
+      "end_sec": 76.607,
+      "subtask": "place the jar with the orange lid you are holding to middle top of tray"
+    },
+    {
+      "start_sec": 76.607,
+      "end_sec": 79.647,
+      "subtask": "pick up the large jar with a green lid from the top-left of the tray"
+    },
+    {
+      "start_sec": 79.647,
+      "end_sec": 83.091,
+      "subtask": "unscrew the lid from the container you are holding"
+    },
+    {
+      "start_sec": 83.091,
+      "end_sec": 90.155,
+      "subtask": "stir the sugar with a spoon"
+    },
+    {
+      "start_sec": 90.155,
+      "end_sec": 93.621,
+      "subtask": "screw the green lid onto the plastic jar you are holding"
+    },
+    {
+      "start_sec": 93.621,
+      "end_sec": 96.283,
+      "subtask": "place the jar you are holding on the left bottom side of the tray"
+    },
+    {
+      "start_sec": 96.283,
+      "end_sec": 98.559,
+      "subtask": "pick up the plastic jar containing beans from right bottom of the table"
+    },
+    {
+      "start_sec": 98.559,
+      "end_sec": 101.158,
+      "subtask": "remove the pink lid from the container you are holding"
+    },
+    {
+      "start_sec": 101.158,
+      "end_sec": 104.681,
+      "subtask": "stir the beens with your hand"
+    },
+    {
+      "start_sec": 104.681,
+      "end_sec": 109.199,
+      "subtask": "close small jar containing coffee beans in your hand with the pink lid you are holding"
+    },
+    {
+      "start_sec": 109.199,
+      "end_sec": 110.614,
+      "subtask": "place the small jar with a pink lid in your hand on the bottom right side of tray"
+    },
+    {
+      "start_sec": 110.614,
+      "end_sec": 111.601,
+      "subtask": "pick up the plastic jar containing white powder from bottom middle of the table"
+    },
+    {
+      "start_sec": 111.601,
+      "end_sec": 112.228,
+      "subtask": "remove the pink lid from the jar you are holding"
+    },
+    {
+      "start_sec": 112.228,
+      "end_sec": 115.374,
+      "subtask": "inspect the powder inside the container"
+    },
+    {
+      "start_sec": 115.374,
+      "end_sec": 117.032,
+      "subtask": "close the small jar you are holding containing white powder with the pink lid"
+    },
+    {
+      "start_sec": 117.032,
+      "end_sec": 118.44,
+      "subtask": "place the small jar in your hand between the two jars with coffee beans on tray"
+    },
+    {
+      "start_sec": 118.44,
+      "end_sec": 120.037,
+      "subtask": "pick up small jar containing coffee beans from the bottom left of the tray"
+    },
+    {
+      "start_sec": 120.037,
+      "end_sec": 121.212,
+      "subtask": "unscrew and remove the pink lid from the jar you are holding"
+    },
+    {
+      "start_sec": 121.212,
+      "end_sec": 125.329,
+      "subtask": "stir the beens with your hand"
+    },
+    {
+      "start_sec": 125.329,
+      "end_sec": 128.369,
+      "subtask": "close the small jar you are holding with the pink lid"
+    },
+    {
+      "start_sec": 128.369,
+      "end_sec": 131.69,
+      "subtask": "place the small jar with a pink lid you are holding on the left bottom side of tray"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 73,
+    "local_reannotation_saved_at_unix": 1782486078.376809,
+    "num_segments": 41,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/48_Opening%20and%20closing%20containers_jar.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_11.mp4",
+  "video_bytes": 24038677
+}

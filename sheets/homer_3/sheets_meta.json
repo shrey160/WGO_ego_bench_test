@@ -1,0 +1,28 @@
+{
+  "episode_id": "homer_3",
+  "fps": 2.0,
+  "step_sec": 0.5,
+  "tile_width": 224,
+  "tile_height": 96,
+  "layout": "4x5",
+  "frames_per_sheet": 20,
+  "total_frames": 275,
+  "duration_covered_sec": 137.0,
+  "num_sheets": 14,
+  "sheets": [
+    "sheet_01.jpg",
+    "sheet_02.jpg",
+    "sheet_03.jpg",
+    "sheet_04.jpg",
+    "sheet_05.jpg",
+    "sheet_06.jpg",
+    "sheet_07.jpg",
+    "sheet_08.jpg",
+    "sheet_09.jpg",
+    "sheet_10.jpg",
+    "sheet_11.jpg",
+    "sheet_12.jpg",
+    "sheet_13.jpg",
+    "sheet_14.jpg"
+  ]
+}

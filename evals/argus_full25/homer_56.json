@@ -1,0 +1,60 @@
+{
+  "episode_id": "homer_56",
+  "segments": [
+    {
+      "start": 1.0,
+      "end": 13.5,
+      "labels": {
+        "subtask": "Unfold and lay the pink towel flat on the table",
+        "verb": "unfold",
+        "object": "pink towel",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 14.0,
+      "end": 15.5,
+      "labels": {
+        "subtask": "Fold the pink towel in half horizontally on the table",
+        "verb": "fold",
+        "object": "pink towel",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 17.5,
+      "end": 24.5,
+      "labels": {
+        "subtask": "Fold the pink towel in half vertically and lay it flat on the table",
+        "verb": "fold",
+        "object": "pink towel",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 27.0,
+      "end": 43.5,
+      "labels": {
+        "subtask": "Roll the folded pink towel away from the body on the table",
+        "verb": "roll",
+        "object": "pink towel",
+        "target": "table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 50.0,
+      "end": 52.0,
+      "labels": {
+        "subtask": "Rotate the rolled pink towel vertically on the table",
+        "verb": "rotate",
+        "object": "rolled pink towel",
+        "target": "table",
+        "hand": "both"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "homer_53",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 2.531,
+      "end_sec": 4.56,
+      "subtask": "pick up the left and right shoelace"
+    },
+    {
+      "start_sec": 4.56,
+      "end_sec": 11.283,
+      "subtask": "cross the two lace ends and pull tight"
+    },
+    {
+      "start_sec": 11.283,
+      "end_sec": 12.948,
+      "subtask": "make a loop (\"bunny ear\") with one lace"
+    },
+    {
+      "start_sec": 12.948,
+      "end_sec": 16.614,
+      "subtask": "wrap the other lace around the base of that loop and push through the hole that forms behind the loop, creating a second loop."
+    },
+    {
+      "start_sec": 16.614,
+      "end_sec": 17.464,
+      "subtask": "pull both loops outward until the knot is snug"
+    },
+    {
+      "start_sec": 17.464,
+      "end_sec": 19.434,
+      "subtask": "pick up the left shoe"
+    },
+    {
+      "start_sec": 19.434,
+      "end_sec": 28.826,
+      "subtask": "put the shoe onto your left leg"
+    },
+    {
+      "start_sec": 28.826,
+      "end_sec": 29.94,
+      "subtask": "pick up the left and right shoelace"
+    },
+    {
+      "start_sec": 29.94,
+      "end_sec": 33.252,
+      "subtask": "cross the two lace ends and pull tight"
+    },
+    {
+      "start_sec": 33.252,
+      "end_sec": 35.438,
+      "subtask": "make a loop (\"bunny ear\") with one lace"
+    },
+    {
+      "start_sec": 35.438,
+      "end_sec": 42.275,
+      "subtask": "wrap the other lace around the base of that loop and push through the hole that forms behind the loop, creating a second loop"
+    },
+    {
+      "start_sec": 42.275,
+      "end_sec": 44.732,
+      "subtask": "pull both loops outward until the knot is snug."
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 94,
+    "local_reannotation_saved_at_unix": 1782490569.137565,
+    "num_segments": 12,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/31_Tying%20shoelaces_IMG_1388.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_53.mp4",
+  "video_bytes": 72222450
+}

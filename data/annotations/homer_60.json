@@ -1,0 +1,108 @@
+{
+  "id": "homer_60",
+  "instruction": "Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 1.814,
+      "subtask": "pick four books from the top of the book stack"
+    },
+    {
+      "start_sec": 1.814,
+      "end_sec": 5.623,
+      "subtask": "place the four books onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 5.623,
+      "end_sec": 8.502,
+      "subtask": "pick up three books from the top of the book stack"
+    },
+    {
+      "start_sec": 8.502,
+      "end_sec": 13.955,
+      "subtask": "place three books onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 13.955,
+      "end_sec": 17.051,
+      "subtask": "pick up three books from the top of the book stack"
+    },
+    {
+      "start_sec": 17.051,
+      "end_sec": 21.19,
+      "subtask": "place three books onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 21.19,
+      "end_sec": 25.702,
+      "subtask": "pick up three books from the top of the book stack"
+    },
+    {
+      "start_sec": 25.702,
+      "end_sec": 31.205,
+      "subtask": "place three books onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 31.205,
+      "end_sec": 33.762,
+      "subtask": "pick up five books from the top of the book stack"
+    },
+    {
+      "start_sec": 33.762,
+      "end_sec": 40.874,
+      "subtask": "place five books onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 40.874,
+      "end_sec": 43.074,
+      "subtask": "pick up one book from the top of the book stack"
+    },
+    {
+      "start_sec": 43.074,
+      "end_sec": 45.709,
+      "subtask": "place the book onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 45.709,
+      "end_sec": 47.788,
+      "subtask": "pick up one book from the top of the book stack"
+    },
+    {
+      "start_sec": 47.788,
+      "end_sec": 50.542,
+      "subtask": "place the book onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 50.542,
+      "end_sec": 52.651,
+      "subtask": "pick up one book from the top of the book stack"
+    },
+    {
+      "start_sec": 52.651,
+      "end_sec": 55.03,
+      "subtask": "place the book onto the middle shelf of the white cabinet"
+    },
+    {
+      "start_sec": 55.03,
+      "end_sec": 57.686,
+      "subtask": "pick four books from the top of the book stack and"
+    },
+    {
+      "start_sec": 57.686,
+      "end_sec": 67.808,
+      "subtask": "place the four books onto the middle shelf of the white cabinet"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 86,
+    "local_reannotation_saved_at_unix": 1782489681.657105,
+    "num_segments": 18,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/38_Placing%20items%20back%20onto%20shelves_Untitled%20design%202.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_60.mp4",
+  "video_bytes": 64024055
+}

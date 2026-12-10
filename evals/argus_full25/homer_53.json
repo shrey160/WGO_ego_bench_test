@@ -1,0 +1,38 @@
+{
+  "episode_id": "homer_53",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 17.5,
+      "labels": {
+        "subtask": "Tie shoelaces on right shoe",
+        "verb": "tie",
+        "object": "shoelaces",
+        "target": "right shoe",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 18.0,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Put left shoe on left foot",
+        "verb": "put on",
+        "object": "left shoe",
+        "target": "left foot",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 26.0,
+      "end": 45.0,
+      "labels": {
+        "subtask": "Tie shoelaces on left shoe",
+        "verb": "tie",
+        "object": "shoelaces",
+        "target": "left shoe",
+        "hand": "both"
+      }
+    }
+  ]
+}

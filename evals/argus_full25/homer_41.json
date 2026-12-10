@@ -1,0 +1,49 @@
+{
+  "episode_id": "homer_41",
+  "segments": [
+    {
+      "start": 7.5,
+      "end": 14.5,
+      "labels": {
+        "subtask": "Move small water bottle from counter to stove",
+        "verb": "move",
+        "object": "small water bottle",
+        "target": "stove",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 18.0,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Move clear water bottle from counter to stove",
+        "verb": "move",
+        "object": "clear water bottle",
+        "target": "stove",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 30.0,
+      "end": 44.0,
+      "labels": {
+        "subtask": "Move red syrup bottle from counter to stove",
+        "verb": "move",
+        "object": "red syrup bottle",
+        "target": "stove",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 44.5,
+      "end": 48.0,
+      "labels": {
+        "subtask": "Arrange bottles on stove",
+        "verb": "arrange",
+        "object": "bottles",
+        "target": "stove",
+        "hand": "both"
+      }
+    }
+  ]
+}

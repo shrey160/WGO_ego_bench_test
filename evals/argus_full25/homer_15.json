@@ -1,0 +1,269 @@
+{
+  "episode_id": "homer_15",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.5,
+      "labels": {
+        "subtask": "unfold and lay white cloth flat on bed",
+        "verb": "unfold",
+        "object": "white cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 7.5,
+      "end": 10.0,
+      "labels": {
+        "subtask": "fold white cloth in half vertically on bed",
+        "verb": "fold",
+        "object": "white cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 13.0,
+      "end": 15.0,
+      "labels": {
+        "subtask": "fold white cloth in half horizontally on bed",
+        "verb": "fold",
+        "object": "white cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 17.5,
+      "end": 20.5,
+      "labels": {
+        "subtask": "fold white cloth in half vertically on bed",
+        "verb": "fold",
+        "object": "white cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 22.0,
+      "end": 24.5,
+      "labels": {
+        "subtask": "fold white cloth in half horizontally on bed",
+        "verb": "fold",
+        "object": "white cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 25.0,
+      "end": 29.5,
+      "labels": {
+        "subtask": "pick up folded white cloth and place on right side of bed",
+        "verb": "place",
+        "object": "white cloth",
+        "target": "right side of bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 31.0,
+      "end": 39.0,
+      "labels": {
+        "subtask": "unfold and lay patterned cloth flat on bed",
+        "verb": "unfold",
+        "object": "patterned cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 40.0,
+      "end": 42.5,
+      "labels": {
+        "subtask": "fold patterned cloth in half horizontally on bed",
+        "verb": "fold",
+        "object": "patterned cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 45.0,
+      "end": 49.0,
+      "labels": {
+        "subtask": "straighten and lay patterned cloth flat on bed",
+        "verb": "straighten",
+        "object": "patterned cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 49.5,
+      "end": 52.0,
+      "labels": {
+        "subtask": "fold patterned cloth in half vertically on bed",
+        "verb": "fold",
+        "object": "patterned cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 53.0,
+      "end": 55.5,
+      "labels": {
+        "subtask": "fold patterned cloth in half horizontally on bed",
+        "verb": "fold",
+        "object": "patterned cloth",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 56.5,
+      "end": 62.0,
+      "labels": {
+        "subtask": "pick up folded patterned cloth and place on right side of bed",
+        "verb": "place",
+        "object": "patterned cloth",
+        "target": "right side of bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 63.0,
+      "end": 69.5,
+      "labels": {
+        "subtask": "unfold and lay turquoise towel flat on bed",
+        "verb": "unfold",
+        "object": "turquoise towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 70.0,
+      "end": 73.5,
+      "labels": {
+        "subtask": "fold turquoise towel in half vertically on bed",
+        "verb": "fold",
+        "object": "turquoise towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 78.5,
+      "end": 81.0,
+      "labels": {
+        "subtask": "fold turquoise towel in half horizontally on bed",
+        "verb": "fold",
+        "object": "turquoise towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 82.5,
+      "end": 86.0,
+      "labels": {
+        "subtask": "straighten and lay turquoise towel flat on bed",
+        "verb": "straighten",
+        "object": "turquoise towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 87.5,
+      "end": 91.0,
+      "labels": {
+        "subtask": "fold turquoise towel in half vertically on bed",
+        "verb": "fold",
+        "object": "turquoise towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 92.0,
+      "end": 96.0,
+      "labels": {
+        "subtask": "pick up folded turquoise towel and place on right side of bed",
+        "verb": "place",
+        "object": "turquoise towel",
+        "target": "right side of bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 101.0,
+      "end": 110.5,
+      "labels": {
+        "subtask": "unfold and lay striped towel flat on bed",
+        "verb": "unfold",
+        "object": "striped towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 111.5,
+      "end": 114.0,
+      "labels": {
+        "subtask": "fold striped towel in half horizontally on bed",
+        "verb": "fold",
+        "object": "striped towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 115.0,
+      "end": 119.0,
+      "labels": {
+        "subtask": "straighten and lay striped towel flat on bed",
+        "verb": "straighten",
+        "object": "striped towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 120.5,
+      "end": 123.5,
+      "labels": {
+        "subtask": "fold striped towel in half vertically on bed",
+        "verb": "fold",
+        "object": "striped towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 124.0,
+      "end": 128.5,
+      "labels": {
+        "subtask": "pick up and place folded striped towel back on bed",
+        "verb": "place",
+        "object": "striped towel",
+        "target": "bed",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 131.0,
+      "end": 132.0,
+      "labels": {
+        "subtask": "pick up folded striped towel and move to right side of bed",
+        "verb": "move",
+        "object": "striped towel",
+        "target": "right side of bed",
+        "hand": "both"
+      }
+    }
+  ]
+}

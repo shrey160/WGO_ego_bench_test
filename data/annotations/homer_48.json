@@ -1,0 +1,153 @@
+{
+  "id": "homer_48",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 2.418,
+      "subtask": "pick up the plastic container with green lid"
+    },
+    {
+      "start_sec": 2.418,
+      "end_sec": 4.614,
+      "subtask": "place the plastic container with green lid on the counter"
+    },
+    {
+      "start_sec": 4.614,
+      "end_sec": 6.117,
+      "subtask": "pick up the plastic container with green lid"
+    },
+    {
+      "start_sec": 6.117,
+      "end_sec": 8.854,
+      "subtask": "place the container with green lid onto the white container with green lid"
+    },
+    {
+      "start_sec": 8.854,
+      "end_sec": 10.537,
+      "subtask": "pick up the plastic container with green lid"
+    },
+    {
+      "start_sec": 10.537,
+      "end_sec": 13.114,
+      "subtask": "stack the green-lidded container on the stack of green-lidded containers"
+    },
+    {
+      "start_sec": 13.114,
+      "end_sec": 15.712,
+      "subtask": "pickup the white transparent container"
+    },
+    {
+      "start_sec": 15.712,
+      "end_sec": 17.63,
+      "subtask": "place the white transparent container on the counter"
+    },
+    {
+      "start_sec": 17.63,
+      "end_sec": 19.413,
+      "subtask": "pickup the white transparent container"
+    },
+    {
+      "start_sec": 19.413,
+      "end_sec": 21.88,
+      "subtask": "place the white transparent container onto a white transparent container"
+    },
+    {
+      "start_sec": 21.88,
+      "end_sec": 23.942,
+      "subtask": "pickup the white transparent container"
+    },
+    {
+      "start_sec": 23.942,
+      "end_sec": 27.459,
+      "subtask": "place the white transparent container onto a stack of white transparent container"
+    },
+    {
+      "start_sec": 27.459,
+      "end_sec": 29.001,
+      "subtask": "pick up the yellow-lidded container"
+    },
+    {
+      "start_sec": 29.001,
+      "end_sec": 31.443,
+      "subtask": "place the yellow-lidded container on top of the stack of clear containers"
+    },
+    {
+      "start_sec": 31.443,
+      "end_sec": 35.166,
+      "subtask": "pick up the white transparent container"
+    },
+    {
+      "start_sec": 35.166,
+      "end_sec": 37.796,
+      "subtask": "place the white transparent container next to the stack of clear containers"
+    },
+    {
+      "start_sec": 37.796,
+      "end_sec": 41.222,
+      "subtask": "move a stack of three yellow plastic cups from next to the sink to microwave"
+    },
+    {
+      "start_sec": 41.222,
+      "end_sec": 41.893,
+      "subtask": "pick up gold-lidded cylindrical container"
+    },
+    {
+      "start_sec": 41.893,
+      "end_sec": 42.547,
+      "subtask": "put the gold-lidded cylindrical container right next to the orange bag"
+    },
+    {
+      "start_sec": 42.547,
+      "end_sec": 43.248,
+      "subtask": "pick up the yellow-lidded cylindrical container from top of stack"
+    },
+    {
+      "start_sec": 43.248,
+      "end_sec": 43.635,
+      "subtask": "place the yellow-lidded cylindrical container  under the gold-lidded container"
+    },
+    {
+      "start_sec": 43.635,
+      "end_sec": 44.532,
+      "subtask": "pick up a container with cookies"
+    },
+    {
+      "start_sec": 44.532,
+      "end_sec": 46.305,
+      "subtask": "place container with cookies on top of the clear container"
+    },
+    {
+      "start_sec": 46.305,
+      "end_sec": 47.706,
+      "subtask": "pick up the yellow lid container"
+    },
+    {
+      "start_sec": 47.706,
+      "end_sec": 49.747,
+      "subtask": "place the yellow lid container onto the clear plastic container with cookies"
+    },
+    {
+      "start_sec": 49.747,
+      "end_sec": 51.691,
+      "subtask": "pick up the gold-lidded jar"
+    },
+    {
+      "start_sec": 51.691,
+      "end_sec": 53.998,
+      "subtask": "place the gold-lidded jar on top of yellow lidded container"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 96,
+    "local_reannotation_saved_at_unix": 1782499246.7128909,
+    "num_segments": 27,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/46_Stack%20food%20storage%20containers_IMG_7487.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_48.mp4",
+  "video_bytes": 36705435
+}

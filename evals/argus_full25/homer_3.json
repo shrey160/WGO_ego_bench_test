@@ -1,0 +1,104 @@
+{
+  "episode_id": "homer_3",
+  "segments": [
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "labels": {
+        "subtask": "Pick up brown powder packet",
+        "verb": "pick up",
+        "object": "brown powder packet",
+        "target": "over bowl",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 4.0,
+      "end": 8.0,
+      "labels": {
+        "subtask": "Pour brown powder from packet into bowl",
+        "verb": "pour",
+        "object": "brown powder",
+        "target": "bowl",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 8.0,
+      "end": 10.0,
+      "labels": {
+        "subtask": "Place brown powder packet on table",
+        "verb": "place",
+        "object": "brown powder packet",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 10.5,
+      "end": 12.5,
+      "labels": {
+        "subtask": "Pick up cup of water from table",
+        "verb": "pick up",
+        "object": "cup of water",
+        "target": "over bowl",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 12.5,
+      "end": 17.0,
+      "labels": {
+        "subtask": "Pour water from cup into bowl",
+        "verb": "pour",
+        "object": "water",
+        "target": "bowl",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 17.0,
+      "end": 18.5,
+      "labels": {
+        "subtask": "Place cup on table",
+        "verb": "place",
+        "object": "cup",
+        "target": "table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 18.5,
+      "end": 20.5,
+      "labels": {
+        "subtask": "Pick up spoon from table",
+        "verb": "pick up",
+        "object": "spoon",
+        "target": "bowl",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 20.5,
+      "end": 132.5,
+      "labels": {
+        "subtask": "Stir contents in bowl with spoon",
+        "verb": "stir",
+        "object": "contents",
+        "target": "bowl",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 132.5,
+      "end": 136.5,
+      "labels": {
+        "subtask": "Rest spoon in bowl and release",
+        "verb": "place",
+        "object": "spoon",
+        "target": "bowl",
+        "hand": "both"
+      }
+    }
+  ]
+}

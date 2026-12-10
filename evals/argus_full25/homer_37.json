@@ -1,0 +1,115 @@
+{
+  "episode_id": "homer_37",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 7.5,
+      "labels": {
+        "subtask": "Slice the left tomato into slices on the cutting board",
+        "verb": "slice",
+        "object": "left tomato",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 8.0,
+      "end": 14.5,
+      "labels": {
+        "subtask": "Slice the tomato slices into strips on the cutting board",
+        "verb": "slice",
+        "object": "tomato slices",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 15.0,
+      "end": 23.5,
+      "labels": {
+        "subtask": "Chop the tomato strips into dices on the cutting board",
+        "verb": "chop",
+        "object": "tomato strips",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 24.0,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Move a tomato slice to the left side of the cutting board",
+        "verb": "move",
+        "object": "tomato slice",
+        "target": "left side of the cutting board",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 25.5,
+      "end": 31.5,
+      "labels": {
+        "subtask": "Slice the tomato slice into strips on the cutting board",
+        "verb": "slice",
+        "object": "tomato slice",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 33.5,
+      "end": 46.0,
+      "labels": {
+        "subtask": "Chop the tomato strips into dices on the cutting board",
+        "verb": "chop",
+        "object": "tomato strips",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 46.5,
+      "end": 48.5,
+      "labels": {
+        "subtask": "Move the remaining tomato slice to the left side of the cutting board",
+        "verb": "move",
+        "object": "remaining tomato slice",
+        "target": "left side of the cutting board",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 48.5,
+      "end": 52.0,
+      "labels": {
+        "subtask": "Slice the tomato slice into strips on the cutting board",
+        "verb": "slice",
+        "object": "tomato slice",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 53.5,
+      "end": 61.5,
+      "labels": {
+        "subtask": "Chop the tomato strips into dices on the cutting board",
+        "verb": "chop",
+        "object": "tomato strips",
+        "target": "cutting board",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 62.0,
+      "end": 64.0,
+      "labels": {
+        "subtask": "Place the right tomato from the cutting board into the bowl",
+        "verb": "place",
+        "object": "right tomato",
+        "target": "bowl",
+        "hand": "left"
+      }
+    }
+  ]
+}

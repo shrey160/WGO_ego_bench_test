@@ -1,0 +1,198 @@
+{
+  "id": "homer_39",
+  "instruction": "Spray and wipe countertop, clean stovetop, wipe dining table",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 0.417,
+      "subtask": "pick up the stainless steel metal cup"
+    },
+    {
+      "start_sec": 0.417,
+      "end_sec": 0.95,
+      "subtask": "place the stainless steel metal cup next to the grey bag"
+    },
+    {
+      "start_sec": 0.95,
+      "end_sec": 4.26,
+      "subtask": "wipe the countertop with a blue grey cloth next to the mixer"
+    },
+    {
+      "start_sec": 4.26,
+      "end_sec": 4.783,
+      "subtask": "pick up the wire fruit bowl"
+    },
+    {
+      "start_sec": 4.783,
+      "end_sec": 5.485,
+      "subtask": "place the wire fruit bowl next to the mixer"
+    },
+    {
+      "start_sec": 5.485,
+      "end_sec": 6.438,
+      "subtask": "pick up the metal cup"
+    },
+    {
+      "start_sec": 6.438,
+      "end_sec": 13.38,
+      "subtask": "wipe the granite countertop with a blue grey sponge next to the fruit bowl"
+    },
+    {
+      "start_sec": 13.38,
+      "end_sec": 14.678,
+      "subtask": "place the metal cup to the right of the fruit bowl"
+    },
+    {
+      "start_sec": 14.678,
+      "end_sec": 15.974,
+      "subtask": "pick up the beige container from the countertop"
+    },
+    {
+      "start_sec": 15.974,
+      "end_sec": 17.547,
+      "subtask": "wipe the countertop with a blue grey cloth"
+    },
+    {
+      "start_sec": 17.547,
+      "end_sec": 18.356,
+      "subtask": "place the beige container on the countertop next to the metal cup"
+    },
+    {
+      "start_sec": 18.356,
+      "end_sec": 19.082,
+      "subtask": "pick up the metal container below the beige container"
+    },
+    {
+      "start_sec": 19.082,
+      "end_sec": 19.707,
+      "subtask": "place the metal container below the metal cup"
+    },
+    {
+      "start_sec": 19.707,
+      "end_sec": 20.89,
+      "subtask": "pick up the blue-capped jar next to the beige container"
+    },
+    {
+      "start_sec": 20.89,
+      "end_sec": 21.748,
+      "subtask": "place the blue-capped jar below the metal container"
+    },
+    {
+      "start_sec": 21.748,
+      "end_sec": 24.58,
+      "subtask": "pick up the metal container next to washer rack"
+    },
+    {
+      "start_sec": 24.58,
+      "end_sec": 26.306,
+      "subtask": "wipe the countertop with a blue grey cloth"
+    },
+    {
+      "start_sec": 26.306,
+      "end_sec": 27.621,
+      "subtask": "place the metal container in your hand next to the washer rack"
+    },
+    {
+      "start_sec": 27.621,
+      "end_sec": 28.494,
+      "subtask": "pick the metal container closest to your left hand"
+    },
+    {
+      "start_sec": 28.494,
+      "end_sec": 29.344,
+      "subtask": "move the metal container in your hand next to the beige container"
+    },
+    {
+      "start_sec": 29.344,
+      "end_sec": 30.121,
+      "subtask": "pick up the blue-capped bottle near your left hand"
+    },
+    {
+      "start_sec": 30.121,
+      "end_sec": 30.867,
+      "subtask": "move the blue-capped bottle below the beige container"
+    },
+    {
+      "start_sec": 30.867,
+      "end_sec": 33.385,
+      "subtask": "wipe the granite countertop with a blue grey cloth under the blue-capped bottle"
+    },
+    {
+      "start_sec": 33.385,
+      "end_sec": 34.626,
+      "subtask": "wipe the countertop with a cloth next to the washer rack"
+    },
+    {
+      "start_sec": 34.626,
+      "end_sec": 34.881,
+      "subtask": "pick up the metal object with red rubber"
+    },
+    {
+      "start_sec": 34.881,
+      "end_sec": 35.823,
+      "subtask": "place the metal object with red rubber below the fruit bowl"
+    },
+    {
+      "start_sec": 35.823,
+      "end_sec": 37.413,
+      "subtask": "pick up the rolling board"
+    },
+    {
+      "start_sec": 37.413,
+      "end_sec": 39.575,
+      "subtask": "move rolling board to the left"
+    },
+    {
+      "start_sec": 39.575,
+      "end_sec": 43.989,
+      "subtask": "wipe the kitchen countertop with a blue grey cloth next to the rolling board"
+    },
+    {
+      "start_sec": 43.989,
+      "end_sec": 44.346,
+      "subtask": "hold the holder of pan located under the stove"
+    },
+    {
+      "start_sec": 44.346,
+      "end_sec": 45.213,
+      "subtask": "turn the holder of pan by 45 degrees clockwise"
+    },
+    {
+      "start_sec": 45.213,
+      "end_sec": 50.255,
+      "subtask": "wipe the kitchen countertop with a blue grey cloth next to the rolling board"
+    },
+    {
+      "start_sec": 50.255,
+      "end_sec": 53.261,
+      "subtask": "wipe the edge of the countertop"
+    },
+    {
+      "start_sec": 53.261,
+      "end_sec": 54.4,
+      "subtask": "unwrap the blue grey cloth"
+    },
+    {
+      "start_sec": 54.4,
+      "end_sec": 56.541,
+      "subtask": "and fold the blue grey once"
+    },
+    {
+      "start_sec": 56.541,
+      "end_sec": 61.13,
+      "subtask": "wipe the granite countertop with a blue grey cloth"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 97,
+    "local_reannotation_saved_at_unix": 1782502195.811711,
+    "num_segments": 36,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_035_Cleaning%20_%20wiping%20a%20surface_20251205_173347_1_2.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_39.mp4",
+  "video_bytes": 129833472
+}

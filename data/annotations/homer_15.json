@@ -1,0 +1,148 @@
+{
+  "id": "homer_15",
+  "instruction": "fold the laundry items neatly",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 6.703,
+      "subtask": "unfold and lay the white cloth flat on the bed"
+    },
+    {
+      "start_sec": 6.703,
+      "end_sec": 9.836,
+      "subtask": "fold the bottom half of the white cloth upward to align with the top edge"
+    },
+    {
+      "start_sec": 9.836,
+      "end_sec": 12.7,
+      "subtask": "smooth the folded white cloth"
+    },
+    {
+      "start_sec": 12.7,
+      "end_sec": 15.599,
+      "subtask": "fold the left side of the white cloth over to the right side"
+    },
+    {
+      "start_sec": 15.599,
+      "end_sec": 20.885,
+      "subtask": "fold the white cloth in half horizontally"
+    },
+    {
+      "start_sec": 20.885,
+      "end_sec": 24.331,
+      "subtask": "fold the white cloth in half"
+    },
+    {
+      "start_sec": 24.331,
+      "end_sec": 30.168,
+      "subtask": "place the folded white cloth on the right side of the bed"
+    },
+    {
+      "start_sec": 30.168,
+      "end_sec": 33.058,
+      "subtask": "pick up the patterned cloth"
+    },
+    {
+      "start_sec": 33.058,
+      "end_sec": 38.968,
+      "subtask": "unfold and spread the patterned cloth flat on the bed"
+    },
+    {
+      "start_sec": 38.968,
+      "end_sec": 44.294,
+      "subtask": "fold the left side of the patterned cloth over to the right"
+    },
+    {
+      "start_sec": 44.294,
+      "end_sec": 51.892,
+      "subtask": "fold the bottom edge of the patterned cloth upward"
+    },
+    {
+      "start_sec": 51.892,
+      "end_sec": 56.744,
+      "subtask": "fold the patterned fabric in half"
+    },
+    {
+      "start_sec": 56.744,
+      "end_sec": 63.4,
+      "subtask": "place the folded patterned cloth on the right side of the bed"
+    },
+    {
+      "start_sec": 63.4,
+      "end_sec": 65.957,
+      "subtask": "pick up the blue pillowcase"
+    },
+    {
+      "start_sec": 65.957,
+      "end_sec": 69.515,
+      "subtask": "unfold and spread the blue pillowcase flat on the bed"
+    },
+    {
+      "start_sec": 69.515,
+      "end_sec": 73.063,
+      "subtask": "fold the bottom edge of the blue towel upward"
+    },
+    {
+      "start_sec": 73.063,
+      "end_sec": 82.51,
+      "subtask": "fold the left half of the blue towel over to the right"
+    },
+    {
+      "start_sec": 82.51,
+      "end_sec": 85.189,
+      "subtask": "smooth the blue towel"
+    },
+    {
+      "start_sec": 85.189,
+      "end_sec": 90.733,
+      "subtask": "fold the light blue towel in half and smooth it down"
+    },
+    {
+      "start_sec": 90.733,
+      "end_sec": 97.109,
+      "subtask": "lift the folded blue cloth from the bed and move it to the right"
+    },
+    {
+      "start_sec": 97.109,
+      "end_sec": 101.047,
+      "subtask": "pick up the green and white striped towel"
+    },
+    {
+      "start_sec": 101.047,
+      "end_sec": 110.966,
+      "subtask": "spread the green and white striped towel flat on the bed"
+    },
+    {
+      "start_sec": 110.966,
+      "end_sec": 116.071,
+      "subtask": "fold the left side of the green striped towel to the right"
+    },
+    {
+      "start_sec": 116.071,
+      "end_sec": 119.276,
+      "subtask": "smooth folded green striped cloth"
+    },
+    {
+      "start_sec": 119.276,
+      "end_sec": 123.919,
+      "subtask": "fold the green striped cloth in half"
+    },
+    {
+      "start_sec": 123.919,
+      "end_sec": 132.3,
+      "subtask": "lift the folded green striped cloth and move it to the right"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 77,
+    "local_reannotation_saved_at_unix": 1782487665.1281831,
+    "num_segments": 26,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/72_Folding%20clothes%20or%20towels_WhatsApp%20Video%202026-03-04%20at%208.17.26%20PM.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_15.mp4",
+  "video_bytes": 28755543
+}

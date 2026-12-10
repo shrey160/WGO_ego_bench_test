@@ -1,0 +1,19 @@
+{
+  "episode_id": "homer_53",
+  "fps": 2.0,
+  "step_sec": 0.5,
+  "tile_width": 224,
+  "tile_height": 126,
+  "layout": "4x5",
+  "frames_per_sheet": 20,
+  "total_frames": 94,
+  "duration_covered_sec": 46.5,
+  "num_sheets": 5,
+  "sheets": [
+    "sheet_01.jpg",
+    "sheet_02.jpg",
+    "sheet_03.jpg",
+    "sheet_04.jpg",
+    "sheet_05.jpg"
+  ]
+}

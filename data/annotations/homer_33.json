@@ -1,0 +1,58 @@
+{
+  "id": "homer_33",
+  "instruction": "dice an onion with a nice",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 3.625,
+      "subtask": "pick up the green-handled knife"
+    },
+    {
+      "start_sec": 3.625,
+      "end_sec": 5.794,
+      "subtask": "pick up onion from the cutting board"
+    },
+    {
+      "start_sec": 5.794,
+      "end_sec": 11.372,
+      "subtask": "peel the top of the red onion using a knife"
+    },
+    {
+      "start_sec": 11.372,
+      "end_sec": 16.95,
+      "subtask": "peel the bottom of the red onion using a knife"
+    },
+    {
+      "start_sec": 16.95,
+      "end_sec": 43.909,
+      "subtask": "peel the red onion with a knife"
+    },
+    {
+      "start_sec": 43.909,
+      "end_sec": 48.689,
+      "subtask": "cut the red onion in half in your hand"
+    },
+    {
+      "start_sec": 48.689,
+      "end_sec": 63.851,
+      "subtask": "slice the purple onion on the cutting board"
+    },
+    {
+      "start_sec": 63.851,
+      "end_sec": 72.23,
+      "subtask": "slice the purple onion on the cutting board"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 80,
+    "local_reannotation_saved_at_unix": 1782488081.982856,
+    "num_segments": 8,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_006_Chopping%20vegetables%20or%20fruit_chopping%20onion%20%281%29.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_33.mp4",
+  "video_bytes": 92678164
+}

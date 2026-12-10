@@ -1,0 +1,48 @@
+{
+  "id": "homer_37",
+  "instruction": "chop the left tomato into dices on the cutting board",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 11.685,
+      "subtask": "cut the left red tomato on the cutting board into wedges"
+    },
+    {
+      "start_sec": 11.685,
+      "end_sec": 22.31,
+      "subtask": "slice the left tomato wedge into dices"
+    },
+    {
+      "start_sec": 22.31,
+      "end_sec": 45.419,
+      "subtask": "slice the middle tomato wedge into dices"
+    },
+    {
+      "start_sec": 45.419,
+      "end_sec": 62.169,
+      "subtask": "slice the remaining tomato wedge into dices"
+    },
+    {
+      "start_sec": 62.169,
+      "end_sec": 62.824,
+      "subtask": "pick up the uncut tomato"
+    },
+    {
+      "start_sec": 62.824,
+      "end_sec": 65.622,
+      "subtask": "place the tomato in your hand to the bowl with others"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 82,
+    "local_reannotation_saved_at_unix": 1782488190.443876,
+    "num_segments": 6,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_024_Combined%20sequence%20%28chop%20%2B%20stir%20%2B%20pour%29_Video%20Project%201%20%281%29.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_37.mp4",
+  "video_bytes": 92719754
+}

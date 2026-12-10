@@ -1,0 +1,14 @@
+[project]
+name = "wgo-bench-ego"
+version = "0.1.0"
+description = "25-episode HomER egocentric minibench from macrodata/WGO-Bench for evaluating Argus & agentic VLMs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0.0",
+    "pyarrow>=18.0.0",
+    "huggingface-hub>=0.25.0",
+    "fsspec>=2024.10.0",
+    "aiohttp>=3.10.0",
+    "requests>=2.32.0",
+]

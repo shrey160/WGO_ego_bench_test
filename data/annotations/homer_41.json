@@ -1,0 +1,53 @@
+{
+  "id": "homer_41",
+  "instruction": "",
+  "segments": [
+    {
+      "start_sec": 5.42,
+      "end_sec": 8.643,
+      "subtask": "pick up the small blue bottle next to the bigger water bottle"
+    },
+    {
+      "start_sec": 8.682,
+      "end_sec": 14.244,
+      "subtask": "carry the plastic water bottle and place it on the silver gas stove"
+    },
+    {
+      "start_sec": 14.244,
+      "end_sec": 20.238,
+      "subtask": "pick up the clear plastic bottle with a blue cap from the counter"
+    },
+    {
+      "start_sec": 20.238,
+      "end_sec": 25.472,
+      "subtask": "carry the plastic water bottle and place it on the gas stove"
+    },
+    {
+      "start_sec": 25.472,
+      "end_sec": 33.671,
+      "subtask": "walk across the kitchen and pick up the glass bottle of red liquid from the counter"
+    },
+    {
+      "start_sec": 33.671,
+      "end_sec": 44.418,
+      "subtask": "carry the glass bottle of red liquid to the stove"
+    },
+    {
+      "start_sec": 44.418,
+      "end_sec": 49.899,
+      "subtask": "place the glass bottle with red liquid between the two bottles of water"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 29,
+    "local_reannotation_saved_at_unix": 1781795400.049995,
+    "num_segments": 7,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/2_Pick%20up%20a%20bottle%20and%20place%20it%20in%20a%20different%20location_IMG_6206.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_41.mp4",
+  "video_bytes": 23833126
+}

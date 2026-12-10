@@ -1,0 +1,346 @@
+{
+  "episode_id": "homer_2",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "labels": {
+        "subtask": "Turn on the kitchen faucet",
+        "verb": "turn on",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 2.5,
+      "end": 7.0,
+      "labels": {
+        "subtask": "Wet the yellow sponge under running water",
+        "verb": "wet",
+        "object": "yellow sponge",
+        "target": "faucet",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 7.0,
+      "end": 11.5,
+      "labels": {
+        "subtask": "Pump dish soap onto the yellow sponge",
+        "verb": "pump",
+        "object": "dish soap",
+        "target": "yellow sponge",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 11.5,
+      "end": 16.5,
+      "labels": {
+        "subtask": "Lather the yellow sponge under running water",
+        "verb": "lather",
+        "object": "yellow sponge",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 16.5,
+      "end": 20.0,
+      "labels": {
+        "subtask": "Scrub a small utensil with the yellow sponge",
+        "verb": "scrub",
+        "object": "utensil",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 20.0,
+      "end": 24.0,
+      "labels": {
+        "subtask": "Pick up and scrub a metal spoon with the yellow sponge",
+        "verb": "scrub",
+        "object": "metal spoon",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 24.0,
+      "end": 29.0,
+      "labels": {
+        "subtask": "Rinse the metal spoon under running water",
+        "verb": "rinse",
+        "object": "metal spoon",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 29.0,
+      "end": 30.5,
+      "labels": {
+        "subtask": "Place the metal spoon on the drying mat",
+        "verb": "place",
+        "object": "metal spoon",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 30.5,
+      "end": 37.5,
+      "labels": {
+        "subtask": "Pick up and scrub the clear glass mug with the yellow sponge",
+        "verb": "scrub",
+        "object": "clear glass mug",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 37.5,
+      "end": 44.5,
+      "labels": {
+        "subtask": "Rinse the clear glass mug under running water",
+        "verb": "rinse",
+        "object": "clear glass mug",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 44.5,
+      "end": 47.0,
+      "labels": {
+        "subtask": "Place the clear glass mug on the drying mat",
+        "verb": "place",
+        "object": "clear glass mug",
+        "target": "drying mat",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 47.5,
+      "end": 55.5,
+      "labels": {
+        "subtask": "Pick up and scrub the black mug with the yellow sponge",
+        "verb": "scrub",
+        "object": "black mug",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 55.5,
+      "end": 59.5,
+      "labels": {
+        "subtask": "Rinse the black mug under running water",
+        "verb": "rinse",
+        "object": "black mug",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 59.5,
+      "end": 62.5,
+      "labels": {
+        "subtask": "Place the black mug on the drying mat",
+        "verb": "place",
+        "object": "black mug",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 62.5,
+      "end": 70.0,
+      "labels": {
+        "subtask": "Pick up and scrub the small drinking glass with the yellow sponge",
+        "verb": "scrub",
+        "object": "small drinking glass",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 70.0,
+      "end": 80.5,
+      "labels": {
+        "subtask": "Rinse the small drinking glass under running water",
+        "verb": "rinse",
+        "object": "small drinking glass",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 80.5,
+      "end": 82.5,
+      "labels": {
+        "subtask": "Place the small drinking glass on the drying mat",
+        "verb": "place",
+        "object": "small drinking glass",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 82.5,
+      "end": 85.0,
+      "labels": {
+        "subtask": "Pick up and wet the yellow sponge under running water",
+        "verb": "wet",
+        "object": "yellow sponge",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 85.0,
+      "end": 97.5,
+      "labels": {
+        "subtask": "Pick up and wash the small white saucer with the yellow sponge",
+        "verb": "wash",
+        "object": "small white saucer",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 97.5,
+      "end": 99.5,
+      "labels": {
+        "subtask": "Place the small white saucer on the drying mat",
+        "verb": "place",
+        "object": "small white saucer",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 100.0,
+      "end": 108.0,
+      "labels": {
+        "subtask": "Pick up and scrub the clear glass bowl with the yellow sponge",
+        "verb": "scrub",
+        "object": "clear glass bowl",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 108.0,
+      "end": 114.5,
+      "labels": {
+        "subtask": "Rinse the clear glass bowl under running water",
+        "verb": "rinse",
+        "object": "clear glass bowl",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 114.5,
+      "end": 116.5,
+      "labels": {
+        "subtask": "Place the clear glass bowl on the drying mat",
+        "verb": "place",
+        "object": "clear glass bowl",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 116.5,
+      "end": 122.5,
+      "labels": {
+        "subtask": "Sweep lemon slices into the sink drain",
+        "verb": "sweep",
+        "object": "lemon slices",
+        "target": "sink drain",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 122.5,
+      "end": 133.5,
+      "labels": {
+        "subtask": "Pick up and wash the white serving spoon with the yellow sponge",
+        "verb": "wash",
+        "object": "white serving spoon",
+        "target": "sink",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 133.5,
+      "end": 135.5,
+      "labels": {
+        "subtask": "Place the white serving spoon on the drying mat",
+        "verb": "place",
+        "object": "white serving spoon",
+        "target": "drying mat",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 135.5,
+      "end": 141.0,
+      "labels": {
+        "subtask": "Wipe the sink basin with the yellow sponge",
+        "verb": "wipe",
+        "object": "sink basin",
+        "target": "sink",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 141.0,
+      "end": 145.0,
+      "labels": {
+        "subtask": "Rinse and squeeze out the yellow sponge under running water",
+        "verb": "rinse",
+        "object": "yellow sponge",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 145.0,
+      "end": 146.5,
+      "labels": {
+        "subtask": "Place the yellow sponge in the sponge holder",
+        "verb": "place",
+        "object": "yellow sponge",
+        "target": "sponge holder",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 146.5,
+      "end": 149.5,
+      "labels": {
+        "subtask": "Rinse both hands under running water",
+        "verb": "rinse",
+        "object": "hands",
+        "target": "faucet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 149.5,
+      "end": 151.5,
+      "labels": {
+        "subtask": "Turn off the kitchen faucet",
+        "verb": "turn off",
+        "object": "faucet",
+        "target": "sink",
+        "hand": "right"
+      }
+    }
+  ]
+}

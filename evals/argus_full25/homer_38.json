@@ -1,0 +1,203 @@
+{
+  "episode_id": "homer_38",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "labels": {
+        "subtask": "Pick up stack of plates from kitchen counter",
+        "verb": "pick up",
+        "object": "stack of plates",
+        "target": "kitchen counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 6.5,
+      "end": 8.5,
+      "labels": {
+        "subtask": "Place first plate on dining table",
+        "verb": "place",
+        "object": "plate",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 9.0,
+      "end": 12.0,
+      "labels": {
+        "subtask": "Place second plate on dining table",
+        "verb": "place",
+        "object": "plate",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 12.5,
+      "end": 15.5,
+      "labels": {
+        "subtask": "Place third plate on dining table",
+        "verb": "place",
+        "object": "plate",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 16.0,
+      "end": 18.0,
+      "labels": {
+        "subtask": "Place fourth plate on dining table",
+        "verb": "place",
+        "object": "plate",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 23.5,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Pick up stacks of drinking glasses from kitchen counter",
+        "verb": "pick up",
+        "object": "drinking glasses",
+        "target": "kitchen counter",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 29.5,
+      "end": 31.5,
+      "labels": {
+        "subtask": "Place first drinking glass beside plate on dining table",
+        "verb": "place",
+        "object": "drinking glass",
+        "target": "dining table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 32.0,
+      "end": 34.0,
+      "labels": {
+        "subtask": "Place second drinking glass beside plate on dining table",
+        "verb": "place",
+        "object": "drinking glass",
+        "target": "dining table",
+        "hand": "left"
+      }
+    },
+    {
+      "start": 34.5,
+      "end": 38.0,
+      "labels": {
+        "subtask": "Place third drinking glass beside plate on dining table",
+        "verb": "place",
+        "object": "drinking glass",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 38.5,
+      "end": 40.5,
+      "labels": {
+        "subtask": "Place fourth drinking glass beside plate on dining table",
+        "verb": "place",
+        "object": "drinking glass",
+        "target": "dining table",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 47.0,
+      "end": 49.5,
+      "labels": {
+        "subtask": "Open cutlery drawer",
+        "verb": "open",
+        "object": "cutlery drawer",
+        "target": "kitchen cabinet",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 51.5,
+      "end": 59.0,
+      "labels": {
+        "subtask": "Pick up knives from cutlery drawer",
+        "verb": "pick up",
+        "object": "knives",
+        "target": "cutlery drawer",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 59.5,
+      "end": 64.5,
+      "labels": {
+        "subtask": "Pick up forks from cutlery drawer",
+        "verb": "pick up",
+        "object": "forks",
+        "target": "cutlery drawer",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 64.5,
+      "end": 66.5,
+      "labels": {
+        "subtask": "Close cutlery drawer",
+        "verb": "close",
+        "object": "cutlery drawer",
+        "target": "kitchen cabinet",
+        "hand": "right"
+      }
+    },
+    {
+      "start": 73.5,
+      "end": 76.0,
+      "labels": {
+        "subtask": "Place fork and knife beside first plate on dining table",
+        "verb": "place",
+        "object": "fork and knife",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 78.0,
+      "end": 80.5,
+      "labels": {
+        "subtask": "Place fork and knife beside second plate on dining table",
+        "verb": "place",
+        "object": "fork and knife",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 82.0,
+      "end": 84.0,
+      "labels": {
+        "subtask": "Place fork and knife beside third plate on dining table",
+        "verb": "place",
+        "object": "fork and knife",
+        "target": "dining table",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 85.5,
+      "end": 89.0,
+      "labels": {
+        "subtask": "Place fork and knife beside fourth plate on dining table",
+        "verb": "place",
+        "object": "fork and knife",
+        "target": "dining table",
+        "hand": "both"
+      }
+    }
+  ]
+}

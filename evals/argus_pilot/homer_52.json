@@ -1,0 +1,71 @@
+{
+  "episode_id": "homer_52",
+  "segments": [
+    {
+      "start": 0.5,
+      "end": 3.0,
+      "labels": {
+        "subtask": "Pick up both shoelaces from the shoe",
+        "verb": "pick up",
+        "object": "shoelaces",
+        "target": "shoe",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 3.0,
+      "end": 7.5,
+      "labels": {
+        "subtask": "Cross shoelaces and pull tight into a base knot",
+        "verb": "tie",
+        "object": "shoelaces",
+        "target": "shoe",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 10.0,
+      "end": 12.5,
+      "labels": {
+        "subtask": "Form a loop with the left shoelace",
+        "verb": "form",
+        "object": "left shoelace",
+        "target": "shoe",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 12.5,
+      "end": 16.0,
+      "labels": {
+        "subtask": "Wrap the right shoelace around the left shoelace loop",
+        "verb": "wrap",
+        "object": "right shoelace",
+        "target": "left shoelace loop",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 16.0,
+      "end": 25.5,
+      "labels": {
+        "subtask": "Tuck right shoelace through and pull loops tight into a bow",
+        "verb": "tie",
+        "object": "shoelace bow",
+        "target": "shoe",
+        "hand": "both"
+      }
+    },
+    {
+      "start": 26.0,
+      "end": 31.5,
+      "labels": {
+        "subtask": "Tie a double knot with the shoelace loops and release",
+        "verb": "tie",
+        "object": "shoelace loops",
+        "target": "shoe",
+        "hand": "both"
+      }
+    }
+  ]
+}

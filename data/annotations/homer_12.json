@@ -1,0 +1,308 @@
+{
+  "id": "homer_12",
+  "instruction": "open, inspect and close all containers, bottles and jars in front of you",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 2.617,
+      "subtask": "pick up the blue plastic container from the counter and open it"
+    },
+    {
+      "start_sec": 2.617,
+      "end_sec": 3.978,
+      "subtask": "open the blue plastic container"
+    },
+    {
+      "start_sec": 3.978,
+      "end_sec": 5.993,
+      "subtask": "close the blue lid of the plastic container"
+    },
+    {
+      "start_sec": 5.993,
+      "end_sec": 8.363,
+      "subtask": "open the blue lid of the container you are holding"
+    },
+    {
+      "start_sec": 8.363,
+      "end_sec": 9.615,
+      "subtask": "close the blue lid of the plastic container"
+    },
+    {
+      "start_sec": 9.615,
+      "end_sec": 10.981,
+      "subtask": "place the blue container on the left side of black countertop"
+    },
+    {
+      "start_sec": 10.981,
+      "end_sec": 12.622,
+      "subtask": "pick up the nescafe container"
+    },
+    {
+      "start_sec": 12.622,
+      "end_sec": 15.813,
+      "subtask": "remove the red lid from the nescafe container"
+    },
+    {
+      "start_sec": 15.813,
+      "end_sec": 19.669,
+      "subtask": "place the red lid onto the coffee jar to close it"
+    },
+    {
+      "start_sec": 19.669,
+      "end_sec": 21.178,
+      "subtask": "place the red container on the black surface to the right of the blue container"
+    },
+    {
+      "start_sec": 21.178,
+      "end_sec": 22.659,
+      "subtask": "pick up the glass jar"
+    },
+    {
+      "start_sec": 22.659,
+      "end_sec": 25.269,
+      "subtask": "unscrew and remove the black lid from the glass jar"
+    },
+    {
+      "start_sec": 25.269,
+      "end_sec": 27.657,
+      "subtask": "screw the black lid onto the glass jar"
+    },
+    {
+      "start_sec": 27.657,
+      "end_sec": 28.872,
+      "subtask": "place the glass container with black lid onto the black surface to the right of the blue container and bellow the nespreso container"
+    },
+    {
+      "start_sec": 28.872,
+      "end_sec": 30.542,
+      "subtask": "pick up a plastic jar with orange lid"
+    },
+    {
+      "start_sec": 30.542,
+      "end_sec": 33.71,
+      "subtask": "unscrew and remove the orange lid from the plastic jar"
+    },
+    {
+      "start_sec": 33.71,
+      "end_sec": 36.234,
+      "subtask": "place the orange lid onto the jar in your hand and screw it closed"
+    },
+    {
+      "start_sec": 36.234,
+      "end_sec": 37.996,
+      "subtask": "place the container with orange lid onto the black surface to the right of nespreso container"
+    },
+    {
+      "start_sec": 37.996,
+      "end_sec": 39.347,
+      "subtask": "pick up the clear container with blue lid"
+    },
+    {
+      "start_sec": 39.347,
+      "end_sec": 41.961,
+      "subtask": "remove the blue lid from the rectangular food storage container"
+    },
+    {
+      "start_sec": 41.961,
+      "end_sec": 45.323,
+      "subtask": "close the plastic food container with the light blue lid"
+    },
+    {
+      "start_sec": 45.323,
+      "end_sec": 47.159,
+      "subtask": "remove the blue lid from the rectangular food storage container"
+    },
+    {
+      "start_sec": 47.159,
+      "end_sec": 49.529,
+      "subtask": "close the plastic food container with the light blue lid"
+    },
+    {
+      "start_sec": 49.529,
+      "end_sec": 50.703,
+      "subtask": "place the container with blue lid onto the black surface to the right of glass jar with a black lid"
+    },
+    {
+      "start_sec": 50.703,
+      "end_sec": 51.811,
+      "subtask": "pick up the metal container"
+    },
+    {
+      "start_sec": 51.811,
+      "end_sec": 53.559,
+      "subtask": "twist and remove the lid from the metal container"
+    },
+    {
+      "start_sec": 53.559,
+      "end_sec": 57.243,
+      "subtask": "place the lid onto the metal container to close it"
+    },
+    {
+      "start_sec": 57.243,
+      "end_sec": 58.343,
+      "subtask": "twist and remove the lid from the metal container"
+    },
+    {
+      "start_sec": 58.343,
+      "end_sec": 60.117,
+      "subtask": "place the lid onto the metal container to close it"
+    },
+    {
+      "start_sec": 60.117,
+      "end_sec": 60.811,
+      "subtask": "place the metal container onto the black surface to the right of container with blue lid"
+    },
+    {
+      "start_sec": 60.811,
+      "end_sec": 63.162,
+      "subtask": "pick up the clear plastic bottle with pink lid"
+    },
+    {
+      "start_sec": 63.162,
+      "end_sec": 67.296,
+      "subtask": "unscrew and remove the pink lid from the clear plastic bottle"
+    },
+    {
+      "start_sec": 67.296,
+      "end_sec": 71.05,
+      "subtask": "screw the pink lid onto the plastic bottle"
+    },
+    {
+      "start_sec": 71.05,
+      "end_sec": 71.924,
+      "subtask": "place the plastic bottle with pink lid onto the black surface to the right of container with orange lid"
+    },
+    {
+      "start_sec": 71.924,
+      "end_sec": 73.309,
+      "subtask": "pick up the green bottle with green cap"
+    },
+    {
+      "start_sec": 73.309,
+      "end_sec": 77.908,
+      "subtask": "unscrew and remove the green cap from the green bottle"
+    },
+    {
+      "start_sec": 77.908,
+      "end_sec": 82.338,
+      "subtask": "screw the green cap onto the green bottle"
+    },
+    {
+      "start_sec": 82.338,
+      "end_sec": 83.678,
+      "subtask": "place the green bottle onto the black surface to the right of bottle with pink lid"
+    },
+    {
+      "start_sec": 83.678,
+      "end_sec": 85.208,
+      "subtask": "pick up the blue plastic container"
+    },
+    {
+      "start_sec": 85.208,
+      "end_sec": 86.859,
+      "subtask": "remove the lid from the blue plastic container"
+    },
+    {
+      "start_sec": 86.859,
+      "end_sec": 88.461,
+      "subtask": "close the blue lid of the plastic container"
+    },
+    {
+      "start_sec": 88.461,
+      "end_sec": 90.807,
+      "subtask": "place the blue container on the left side of black countertop next to glass jar with black lid"
+    },
+    {
+      "start_sec": 90.807,
+      "end_sec": 92.418,
+      "subtask": "pick up the plastic food container with blue lid"
+    },
+    {
+      "start_sec": 92.418,
+      "end_sec": 94.229,
+      "subtask": "remove the blue lid from the plastic food container"
+    },
+    {
+      "start_sec": 94.229,
+      "end_sec": 96.107,
+      "subtask": "place the blue lid onto the white container of sesame seeds"
+    },
+    {
+      "start_sec": 96.107,
+      "end_sec": 98.145,
+      "subtask": "place the blue container on the black countertop to the right of glass jar with black lid"
+    },
+    {
+      "start_sec": 98.145,
+      "end_sec": 99.665,
+      "subtask": "pick up the small bottle with pink cap"
+    },
+    {
+      "start_sec": 99.665,
+      "end_sec": 104.65,
+      "subtask": "unscrew and remove the pink cap from the small bottle"
+    },
+    {
+      "start_sec": 104.65,
+      "end_sec": 108.22,
+      "subtask": "place the pink lid onto the bottle to close it"
+    },
+    {
+      "start_sec": 108.22,
+      "end_sec": 109.284,
+      "subtask": "place the bottle with pink lid on the black countertop to the right of container with orange lid"
+    },
+    {
+      "start_sec": 109.284,
+      "end_sec": 110.799,
+      "subtask": "pick up the coffee jar with red lid"
+    },
+    {
+      "start_sec": 110.799,
+      "end_sec": 114.118,
+      "subtask": "unscrew and remove the red lid from the coffee jar"
+    },
+    {
+      "start_sec": 114.118,
+      "end_sec": 117.648,
+      "subtask": "screw the red lid onto the nescafe container"
+    },
+    {
+      "start_sec": 117.648,
+      "end_sec": 119.265,
+      "subtask": "place the nescafe container on the black countertop to the right of container with orange lid"
+    },
+    {
+      "start_sec": 119.265,
+      "end_sec": 120.487,
+      "subtask": "pick up the metal container"
+    },
+    {
+      "start_sec": 120.487,
+      "end_sec": 121.806,
+      "subtask": "twist and remove the lid from the metal container"
+    },
+    {
+      "start_sec": 121.806,
+      "end_sec": 123.149,
+      "subtask": "screw the lid onto the silver metal container"
+    },
+    {
+      "start_sec": 123.149,
+      "end_sec": 124.66,
+      "subtask": "place the metal container on the black countertop to the right of container with blue lid"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 75,
+    "local_reannotation_saved_at_unix": 1782486638.407902,
+    "num_segments": 58,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/54_Opening%20and%20closing%20containers_submission01.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_12.mp4",
+  "video_bytes": 19494862
+}

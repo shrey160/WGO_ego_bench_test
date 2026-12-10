@@ -1,0 +1,83 @@
+{
+  "id": "homer_40",
+  "instruction": "Spray and wipe countertop, clean stovetop, wipe dining table",
+  "segments": [
+    {
+      "start_sec": 0.0,
+      "end_sec": 0.955,
+      "subtask": "pick up the blue spray bottle from the table"
+    },
+    {
+      "start_sec": 0.955,
+      "end_sec": 2.809,
+      "subtask": "spray the dining table with the cleaning spray"
+    },
+    {
+      "start_sec": 2.809,
+      "end_sec": 8.5,
+      "subtask": "wipe the dining table with a paper towel"
+    },
+    {
+      "start_sec": 8.5,
+      "end_sec": 9.75,
+      "subtask": "spray cleaning liquid onto the dining table"
+    },
+    {
+      "start_sec": 9.75,
+      "end_sec": 22.309,
+      "subtask": "wipe the round dining table with a paper towel"
+    },
+    {
+      "start_sec": 22.309,
+      "end_sec": 23.209,
+      "subtask": "spray cleaning liquid onto the dining table"
+    },
+    {
+      "start_sec": 23.209,
+      "end_sec": 27.424,
+      "subtask": "wipe the round table with a paper towel"
+    },
+    {
+      "start_sec": 27.424,
+      "end_sec": 28.753,
+      "subtask": "put the spray bottle on the table"
+    },
+    {
+      "start_sec": 28.753,
+      "end_sec": 30.735,
+      "subtask": "pick up the spray bottle from the table with your left hand"
+    },
+    {
+      "start_sec": 30.735,
+      "end_sec": 32.952,
+      "subtask": "spray the dining table with the spray bottle"
+    },
+    {
+      "start_sec": 32.952,
+      "end_sec": 56.06,
+      "subtask": "wipe the round dining table with a paper towel"
+    },
+    {
+      "start_sec": 56.06,
+      "end_sec": 56.472,
+      "subtask": "put the spray bottle on the table"
+    },
+    {
+      "start_sec": 56.473,
+      "end_sec": 59.559,
+      "subtask": "wipe the table surface with a paper towel"
+    }
+  ],
+  "metadata": {
+    "local_reannotation_line": 30,
+    "local_reannotation_saved_at_unix": 1781796273.625887,
+    "num_segments": 13,
+    "source_artifact": "/Users/hynky/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+    "source_dataset": "toloka/HomER",
+    "source_family": "homer",
+    "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_036_Cleaning%20_%20wiping%20a%20surface_wipe_surface.mp4",
+    "updated_from_local_reannotations": true
+  },
+  "video_file": "videos/homer_40.mp4",
+  "video_bytes": 20120590
+}
